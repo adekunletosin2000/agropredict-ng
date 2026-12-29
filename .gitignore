@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+web/dist/
+data/cache/
+artifacts/metrics.json
+artifacts/shap_summary.json
+.env
