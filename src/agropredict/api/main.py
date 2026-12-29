@@ -6,6 +6,7 @@ from typing import Literal
 
 from fastapi import FastAPI, HTTPException, Query, Response
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 APP_ROOT = Path(os.environ.get("AGROPREDICT_ROOT", "."))
@@ -13,6 +14,7 @@ METRICS_PATH = APP_ROOT / os.environ.get("AGROPREDICT_METRICS", "artifacts/metri
 SHAP_PATH = APP_ROOT / os.environ.get("AGROPREDICT_SHAP", "artifacts/shap_summary.json")
 REGIONS_PATH = APP_ROOT / os.environ.get("AGROPREDICT_REGIONS", "data/cache/nigeria_adm1.geojson")
 WEATHER_PATH = APP_ROOT / os.environ.get("AGROPREDICT_WEATHER", "data/cache/nigeria_weather.json")
+WEB_DIST = APP_ROOT / os.environ.get("AGROPREDICT_WEB_DIST", "web/dist")
 
 logging.basicConfig(level=os.environ.get("LOG_LEVEL", "INFO"))
 logger = logging.getLogger("agropredict")
@@ -186,3 +188,19 @@ def simulate(request: SimulateRequest) -> dict:
             "national yield-only model. Regional weather/vegetation training data is required."
         ),
     )
+
+
+def _mount_frontend(application: FastAPI, dist_path: Path) -> bool:
+    if not dist_path.is_dir():
+        logger.warning("Vite build directory is unavailable at %s; serving API only", dist_path)
+        return False
+    application.mount(
+        "/",
+        StaticFiles(directory=str(dist_path), html=True),
+        name="frontend",
+    )
+    logger.info("Serving Vite frontend from %s", dist_path)
+    return True
+
+
+_mount_frontend(app, WEB_DIST)

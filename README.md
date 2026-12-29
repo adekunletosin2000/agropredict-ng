@@ -71,18 +71,30 @@ Open `http://localhost:5173`; API docs: `http://localhost:8000/docs`.
 
 `risk` is accepted for API compatibility; no calibrated crop risk score is currently available. Rainfall tiers are observation-based thresholds, where annual precipitation z-score `<= -1` is “Drought Watch” and `>= +1` is “Wet Watch”; they are not flood forecasts.
 
-## Docker
+## Single-container Docker / Render
 
 ```powershell
-docker compose build
-docker compose up
+docker build -t agropredict-ng .
+docker run --rm -e PORT=8000 -p 8000:8000 agropredict-ng
 ```
 
-Visit `http://localhost:8080` and `http://localhost:8000/docs`. To populate the mounted cache and artifact directories before bringing the app up, run the Python reproduction commands on the host. The dashboard and API otherwise start in an explicit no-data state.
+The same container serves the Vite build and FastAPI on one port. The production frontend is built with `VITE_API_BASE_URL=""`, so requests use same-origin relative URLs; no reverse proxy or production CORS setup is required. `HEAD /` and `GET /` serve the built `index.html`; existing API routes and `/docs` are registered before the static catch-all.
+
+Open `http://localhost:8000`. To verify the Render-style dynamic port locally:
+
+```powershell
+docker run --rm -e PORT=9000 -p 9000:9000 agropredict-ng
+Invoke-WebRequest -Method Head http://localhost:9000/
+Invoke-RestMethod http://localhost:9000/health
+```
+
+The image defaults to `PORT=8000` and `WEB_CONCURRENCY=1`; Render's runtime `PORT` overrides the default. Uvicorn runs as PID 1 via `exec`, so bind/startup failures are visible in container logs. The image includes `data/` and `artifacts/` when present. Compose runs the same single service with local port 8000 by default: `docker compose up --build` (set `$env:PORT=9000` first to test a different port).
+
+The Docker CLI is unavailable in the current development environment, so an image build and container-level port probe could not be run here. `npm run build`, API tests for `HEAD /`/`GET /`, and Compose YAML validation are used locally instead.
 
 ## Deployment
 
-This checkout contains a Docker API and static web container. A deployment has **not** been performed: no hosting account, credentials, or public URL were provided. For a live portfolio instance, deploy the API container to Render, Railway, Fly.io, or a VPS; persist/mount `/app/data` and `/app/artifacts`; configure `CORS_ORIGINS` to the frontend origin; deploy `web/` to a static host or build `web/Dockerfile` and set `VITE_API_BASE_URL` to the public API origin. Run data ingestion and training as a controlled release step and retain the generated artifacts with their lineage. Never advertise ungenerated metrics.
+The single-container image is Render-compatible but a public deployment has **not** been performed: no hosting account, credentials, or public URL were provided. On Render, create a Docker web service from the repository root and allow Render's injected `PORT`; the container binds `0.0.0.0:$PORT` with one worker. Persist `/app/data` and `/app/artifacts` if the service will refresh data or train at runtime. The image includes current artifacts if present at build time. Keep ingestion/training as a controlled release step and retain the generated artifacts with their lineage.
 
 ## Limitations
 

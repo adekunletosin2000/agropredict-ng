@@ -17,10 +17,10 @@ flowchart LR
   CACHE --> CV[Temporal CV / held-out-region CV when labels allow]
   CV --> METRICS[artifacts/metrics.json]
   CV --> SHAP[artifacts/shap_summary.json]
-  METRICS --> API[FastAPI]
+  METRICS --> API[FastAPI + static UI]
   SHAP --> API
   WX --> API
-  API --> WEB[React + Leaflet dashboard]
+  API --> WEB[Single container · one Render PORT]
 ```
 
 ## Current reproducible run
@@ -63,4 +63,4 @@ The yield fetcher uses an intentional local CSV if present, otherwise FAOSTAT, O
 - The year-only linear trend is an intentionally simple benchmark; R² for cassava and sorghum show modest fit. Do not interpret these as prediction promises.
 - Weather is observed state-level climate, not calibrated crop-risk or flood forecasts. No weather-conditioned yield model, fertilizer advice, or causal simulator is enabled.
 - The attribution artifact covers only calendar year.
-- Deployment is **not live**: no hosting account, credentials, or public URL were supplied. Docker/API/web configs are prepared, but no container or public-service deployment was performed in this run.
+- Deployment is **not live**: no hosting account, credentials, or public URL were supplied. The root Dockerfile now builds the Vite app and serves its static files from FastAPI on the same runtime `PORT` (default 8000, one worker). `HEAD /` is covered by a test. Docker CLI was unavailable here, so the image itself was not built or run.

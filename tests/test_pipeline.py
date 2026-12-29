@@ -4,6 +4,7 @@ from pathlib import Path
 
 import httpx
 import pytest
+from fastapi import FastAPI
 
 from agropredict.data.fetch_faostat import (
     _records_from_owid_csv,
@@ -20,16 +21,43 @@ from agropredict.data.fetch_weather import (
 )
 from agropredict.ml.train import evaluate, expanding_window_splits
 from agropredict.api import main as api
+from agropredict.api.main import _mount_frontend
 
 
-def _request(method, url, json=None):
+def _request(method, url, json=None, app=api.app):
     async def send():
         async with httpx.AsyncClient(
-            transport=httpx.ASGITransport(app=api.app), base_url="http://test"
+            transport=httpx.ASGITransport(app=app), base_url="http://test"
         ) as client:
             return await client.request(method, url, json=json)
 
     return asyncio.run(send())
+
+
+def test_frontend_mount_serves_index_for_get_and_head_without_shadowing_api(tmp_path):
+    dist = tmp_path / "dist"
+    dist.mkdir()
+    (dist / "index.html").write_text("<html>frontend</html>", encoding="utf-8")
+    (dist / "app.js").write_text("console.log('app')", encoding="utf-8")
+    test_app = FastAPI()
+
+    @test_app.get("/health")
+    def health():
+        return {"status": "ok"}
+
+    assert _mount_frontend(test_app, dist)
+    head = _request("HEAD", "/", app=test_app)
+    assert head.status_code == 200
+    assert head.headers["content-type"].startswith("text/html")
+    assert _request("GET", "/", app=test_app).text == "<html>frontend</html>"
+    assert _request("GET", "/app.js", app=test_app).text == "console.log('app')"
+    assert _request("GET", "/health", app=test_app).json() == {"status": "ok"}
+    assert _request("GET", "/docs").status_code == 200
+    assert _request("GET", "/health").status_code == 200
+    assert _request("GET", "/metrics").status_code in {200, 503}
+    assert _request("GET", "/regions").status_code in {200, 503}
+    if api.WEB_DIST.is_dir():
+        assert _request("HEAD", "/", app=api.app).status_code == 200
 
 
 def test_faostat_rows_are_unit_checked_and_normalized():

@@ -5,6 +5,4 @@ __pycache__
 node_modules
 web/node_modules
 web/dist
-data/cache
-artifacts
 .env
