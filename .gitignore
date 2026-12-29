@@ -5,6 +5,10 @@ __pycache__/
 node_modules/
 web/dist/
 data/cache/
-artifacts/metrics.json
-artifacts/shap_summary.json
+!data/cache/
+data/cache/*
+!data/cache/faostat_nigeria_yields.json
+!data/cache/nigeria_adm1.geojson
+!data/cache/nigeria_adm1.metadata.json
+!data/cache/nigeria_weather.json
 .env

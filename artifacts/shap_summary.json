@@ -1,0 +1,2395 @@
+{
+  "method": "Exact closed-form linear SHAP for a one-feature LinearRegression model: base = prediction at the training-fold mean year; contribution = coefficient * (test year - training-fold mean year).",
+  "features": [
+    "year"
+  ],
+  "target_unit": "MT/ha",
+  "data_status": "Alternative Public Data",
+  "lineage": {
+    "source": "Our World in Data Grapher, FAO-derived crop yields (Nigeria)",
+    "url": "https://ourworldindata.org/grapher/",
+    "license": "CC BY 4.0 for the Our World in Data chart dataset; underlying FAO source terms may additionally apply",
+    "coverage_start": 1961,
+    "coverage_end": 2024,
+    "source_details": {
+      "maize": "https://ourworldindata.org/grapher/maize-yields.csv",
+      "sorghum": "https://ourworldindata.org/grapher/sorghum-yield.csv",
+      "cassava": "https://ourworldindata.org/grapher/cassava-yields.csv",
+      "fallback_errors": "_fetch_faostat: HTTPStatusError: Server error '521 <none>' for url 'https://fenixservices.fao.org/faostat/api/v1/en/data/QCL?area_code=159&item_code=56&element_code=5419&output_type=objects'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/521"
+    },
+    "last_fetched_at": "2026-12-29T13:16:00.369641Z",
+    "data_status": "Alternative Public Data"
+  },
+  "per_crop": {
+    "cassava": {
+      "global_importance": [
+        {
+          "feature": "year",
+          "mean_abs_shap_mt_ha": 0.561803389894025
+        }
+      ],
+      "local_values": [
+        {
+          "region_id": "NGA",
+          "year": 1965,
+          "base_value_mt_ha": 9.2811255,
+          "feature_values": {
+            "year": 1965
+          },
+          "shap_values_mt_ha": {
+            "year": 0.018524999999999937
+          },
+          "predicted_yield_mt_ha": 9.2996505,
+          "actual_yield_mt_ha": 9.8697
+        },
+        {
+          "region_id": "NGA",
+          "year": 1966,
+          "base_value_mt_ha": 9.398840400000012,
+          "feature_values": {
+            "year": 1966
+          },
+          "shap_values_mt_ha": {
+            "year": 0.36425969999999963
+          },
+          "predicted_yield_mt_ha": 9.763100100000003,
+          "actual_yield_mt_ha": 9.211
+        },
+        {
+          "region_id": "NGA",
+          "year": 1967,
+          "base_value_mt_ha": 9.36753366666666,
+          "feature_values": {
+            "year": 1967
+          },
+          "shap_values_mt_ha": {
+            "year": 0.14891959999999985
+          },
+          "predicted_yield_mt_ha": 9.516453266666659,
+          "actual_yield_mt_ha": 8.957201
+        },
+        {
+          "region_id": "NGA",
+          "year": 1968,
+          "base_value_mt_ha": 9.308914714285713,
+          "feature_values": {
+            "year": 1968
+          },
+          "shap_values_mt_ha": {
+            "year": -0.06948571428571476
+          },
+          "predicted_yield_mt_ha": 9.239429000000001,
+          "actual_yield_mt_ha": 9.7572
+        },
+        {
+          "region_id": "NGA",
+          "year": 1969,
+          "base_value_mt_ha": 9.364950375,
+          "feature_values": {
+            "year": 1969
+          },
+          "shap_values_mt_ha": {
+            "year": 0.11599269642857069
+          },
+          "predicted_yield_mt_ha": 9.48094307142857,
+          "actual_yield_mt_ha": 9.9779005
+        },
+        {
+          "region_id": "NGA",
+          "year": 1970,
+          "base_value_mt_ha": 9.433055944444448,
+          "feature_values": {
+            "year": 1970
+          },
+          "shap_values_mt_ha": {
+            "year": 0.29453324999999964
+          },
+          "predicted_yield_mt_ha": 9.727589194444434,
+          "actual_yield_mt_ha": 11.909
+        },
+        {
+          "region_id": "NGA",
+          "year": 1971,
+          "base_value_mt_ha": 9.680650350000008,
+          "feature_values": {
+            "year": 1971
+          },
+          "shap_values_mt_ha": {
+            "year": 0.9784098166666668
+          },
+          "predicted_yield_mt_ha": 10.659060166666677,
+          "actual_yield_mt_ha": 10.1911
+        },
+        {
+          "region_id": "NGA",
+          "year": 1972,
+          "base_value_mt_ha": 9.72705486363634,
+          "feature_values": {
+            "year": 1972
+          },
+          "shap_values_mt_ha": {
+            "year": 0.939730663636364
+          },
+          "predicted_yield_mt_ha": 10.66678552727268,
+          "actual_yield_mt_ha": 9.968801
+        },
+        {
+          "region_id": "NGA",
+          "year": 1973,
+          "base_value_mt_ha": 9.747200375000006,
+          "feature_values": {
+            "year": 1973
+          },
+          "shap_values_mt_ha": {
+            "year": 0.8435454204545447
+          },
+          "predicted_yield_mt_ha": 10.59074579545458,
+          "actual_yield_mt_ha": 9.896901
+        },
+        {
+          "region_id": "NGA",
+          "year": 1974,
+          "base_value_mt_ha": 9.758715807692312,
+          "feature_values": {
+            "year": 1974
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7483154999999998
+          },
+          "predicted_yield_mt_ha": 10.507031307692301,
+          "actual_yield_mt_ha": 9.5
+        },
+        {
+          "region_id": "NGA",
+          "year": 1975,
+          "base_value_mt_ha": 9.740236107142863,
+          "feature_values": {
+            "year": 1975
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5859741840659337
+          },
+          "predicted_yield_mt_ha": 10.32621029120881,
+          "actual_yield_mt_ha": 10.0
+        },
+        {
+          "region_id": "NGA",
+          "year": 1976,
+          "base_value_mt_ha": 9.757553700000003,
+          "feature_values": {
+            "year": 1976
+          },
+          "shap_values_mt_ha": {
+            "year": 0.559797071428571
+          },
+          "predicted_yield_mt_ha": 10.317350771428565,
+          "actual_yield_mt_ha": 10.185201
+        },
+        {
+          "region_id": "NGA",
+          "year": 1977,
+          "base_value_mt_ha": 9.784281656250002,
+          "feature_values": {
+            "year": 1977
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5700063062499993
+          },
+          "predicted_yield_mt_ha": 10.354287962499981,
+          "actual_yield_mt_ha": 10.0
+        },
+        {
+          "region_id": "NGA",
+          "year": 1978,
+          "base_value_mt_ha": 9.796970970588234,
+          "feature_values": {
+            "year": 1978
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5410146838235292
+          },
+          "predicted_yield_mt_ha": 10.337985654411767,
+          "actual_yield_mt_ha": 10.909101
+        },
+        {
+          "region_id": "NGA",
+          "year": 1979,
+          "base_value_mt_ha": 9.858755972222212,
+          "feature_values": {
+            "year": 1979
+          },
+          "shap_values_mt_ha": {
+            "year": 0.6662569460784309
+          },
+          "predicted_yield_mt_ha": 10.52501291830066,
+          "actual_yield_mt_ha": 10.4348
+        },
+        {
+          "region_id": "NGA",
+          "year": 1980,
+          "base_value_mt_ha": 9.889074078947374,
+          "feature_values": {
+            "year": 1980
+          },
+          "shap_values_mt_ha": {
+            "year": 0.6870789561403502
+          },
+          "predicted_yield_mt_ha": 10.576153035087714,
+          "actual_yield_mt_ha": 9.583301
+        },
+        {
+          "region_id": "NGA",
+          "year": 1981,
+          "base_value_mt_ha": 9.873785424999994,
+          "feature_values": {
+            "year": 1981
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5725050986842103
+          },
+          "predicted_yield_mt_ha": 10.446290523684212,
+          "actual_yield_mt_ha": 9.1667
+        },
+        {
+          "region_id": "NGA",
+          "year": 1982,
+          "base_value_mt_ha": 9.840114690476184,
+          "feature_values": {
+            "year": 1982
+          },
+          "shap_values_mt_ha": {
+            "year": 0.41696859999999974
+          },
+          "predicted_yield_mt_ha": 10.257083290476189,
+          "actual_yield_mt_ha": 9.360001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1983,
+          "base_value_mt_ha": 9.818291340909092,
+          "feature_values": {
+            "year": 1983
+          },
+          "shap_values_mt_ha": {
+            "year": 0.31359231493506473
+          },
+          "predicted_yield_mt_ha": 10.131883655844156,
+          "actual_yield_mt_ha": 9.045501
+        },
+        {
+          "region_id": "NGA",
+          "year": 1984,
+          "base_value_mt_ha": 9.784691760869563,
+          "feature_values": {
+            "year": 1984
+          },
+          "shap_values_mt_ha": {
+            "year": 0.18552467786561253
+          },
+          "predicted_yield_mt_ha": 9.970216438735175,
+          "actual_yield_mt_ha": 9.3725
+        },
+        {
+          "region_id": "NGA",
+          "year": 1985,
+          "base_value_mt_ha": 9.767517104166666,
+          "feature_values": {
+            "year": 1985
+          },
+          "shap_values_mt_ha": {
+            "year": 0.11854031793478251
+          },
+          "predicted_yield_mt_ha": 9.88605742210145,
+          "actual_yield_mt_ha": 11.246501
+        },
+        {
+          "region_id": "NGA",
+          "year": 1986,
+          "base_value_mt_ha": 9.826676460000002,
+          "feature_values": {
+            "year": 1986
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2865351599999999
+          },
+          "predicted_yield_mt_ha": 10.113211620000001,
+          "actual_yield_mt_ha": 11.313201
+        },
+        {
+          "region_id": "NGA",
+          "year": 1987,
+          "base_value_mt_ha": 9.883850480769233,
+          "feature_values": {
+            "year": 1987
+          },
+          "shap_values_mt_ha": {
+            "year": 0.4360160561538459
+          },
+          "predicted_yield_mt_ha": 10.319866536923072,
+          "actual_yield_mt_ha": 10.7733
+        },
+        {
+          "region_id": "NGA",
+          "year": 1988,
+          "base_value_mt_ha": 9.916793055555559,
+          "feature_values": {
+            "year": 1988
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5025462948717949
+          },
+          "predicted_yield_mt_ha": 10.41933935042735,
+          "actual_yield_mt_ha": 11.461801
+        },
+        {
+          "region_id": "NGA",
+          "year": 1989,
+          "base_value_mt_ha": 9.971971910714288,
+          "feature_values": {
+            "year": 1989
+          },
+          "shap_values_mt_ha": {
+            "year": 0.6321866964285715
+          },
+          "predicted_yield_mt_ha": 10.60415860714285,
+          "actual_yield_mt_ha": 10.6136
+        },
+        {
+          "region_id": "NGA",
+          "year": 1990,
+          "base_value_mt_ha": 9.994097017241373,
+          "feature_values": {
+            "year": 1990
+          },
+          "shap_values_mt_ha": {
+            "year": 0.654962933497537
+          },
+          "predicted_yield_mt_ha": 10.649059950738902,
+          "actual_yield_mt_ha": 11.6533
+        },
+        {
+          "region_id": "NGA",
+          "year": 1991,
+          "base_value_mt_ha": 10.049403783333332,
+          "feature_values": {
+            "year": 1991
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7772190362068963
+          },
+          "predicted_yield_mt_ha": 10.826622819540233,
+          "actual_yield_mt_ha": 10.1936
+        },
+        {
+          "region_id": "NGA",
+          "year": 1992,
+          "base_value_mt_ha": 10.054055274193544,
+          "feature_values": {
+            "year": 1992
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7410303451612901
+          },
+          "predicted_yield_mt_ha": 10.795085619354836,
+          "actual_yield_mt_ha": 10.593101
+        },
+        {
+          "region_id": "NGA",
+          "year": 1993,
+          "base_value_mt_ha": 10.070900453124992,
+          "feature_values": {
+            "year": 1993
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7452514853830648
+          },
+          "predicted_yield_mt_ha": 10.816151938508057,
+          "actual_yield_mt_ha": 10.5935
+        },
+        {
+          "region_id": "NGA",
+          "year": 1994,
+          "base_value_mt_ha": 10.086736803030306,
+          "feature_values": {
+            "year": 1994
+          },
+          "shap_values_mt_ha": {
+            "year": 0.747593778409091
+          },
+          "predicted_yield_mt_ha": 10.834330581439389,
+          "actual_yield_mt_ha": 10.5928
+        },
+        {
+          "region_id": "NGA",
+          "year": 1995,
+          "base_value_mt_ha": 10.101621014705884,
+          "feature_values": {
+            "year": 1995
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7482703088235294
+          },
+          "predicted_yield_mt_ha": 10.84989132352942,
+          "actual_yield_mt_ha": 10.6671
+        },
+        {
+          "region_id": "NGA",
+          "year": 1996,
+          "base_value_mt_ha": 10.117777557142858,
+          "feature_values": {
+            "year": 1996
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7539816327731095
+          },
+          "predicted_yield_mt_ha": 10.871759189915963,
+          "actual_yield_mt_ha": 10.6646
+        },
+        {
+          "region_id": "NGA",
+          "year": 1997,
+          "base_value_mt_ha": 10.132967069444447,
+          "feature_values": {
+            "year": 1997
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7576623011904762
+          },
+          "predicted_yield_mt_ha": 10.890629370634926,
+          "actual_yield_mt_ha": 11.881801
+        },
+        {
+          "region_id": "NGA",
+          "year": 1998,
+          "base_value_mt_ha": 10.180232851351349,
+          "feature_values": {
+            "year": 1998
+          },
+          "shap_values_mt_ha": {
+            "year": 0.8585049279279277
+          },
+          "predicted_yield_mt_ha": 11.038737779279288,
+          "actual_yield_mt_ha": 10.7461
+        },
+        {
+          "region_id": "NGA",
+          "year": 1999,
+          "base_value_mt_ha": 10.19512409210526,
+          "feature_values": {
+            "year": 1999
+          },
+          "shap_values_mt_ha": {
+            "year": 0.8579941802987197
+          },
+          "predicted_yield_mt_ha": 11.053118272403978,
+          "actual_yield_mt_ha": 9.5998
+        },
+        {
+          "region_id": "NGA",
+          "year": 2000,
+          "base_value_mt_ha": 10.179859371794876,
+          "feature_values": {
+            "year": 2000
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7682003178137654
+          },
+          "predicted_yield_mt_ha": 10.948059689608641,
+          "actual_yield_mt_ha": 9.700001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2001,
+          "base_value_mt_ha": 10.167862912499999,
+          "feature_values": {
+            "year": 2001
+          },
+          "shap_values_mt_ha": {
+            "year": 0.6938009240384614
+          },
+          "predicted_yield_mt_ha": 10.861663836538455,
+          "actual_yield_mt_ha": 9.601201
+        },
+        {
+          "region_id": "NGA",
+          "year": 2002,
+          "base_value_mt_ha": 10.154041890243903,
+          "feature_values": {
+            "year": 2002
+          },
+          "shap_values_mt_ha": {
+            "year": 0.6184939097560977
+          },
+          "predicted_yield_mt_ha": 10.7725358,
+          "actual_yield_mt_ha": 9.9013
+        },
+        {
+          "region_id": "NGA",
+          "year": 2003,
+          "base_value_mt_ha": 10.148024226190472,
+          "feature_values": {
+            "year": 2003
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5709888266550524
+          },
+          "predicted_yield_mt_ha": 10.719013052845519,
+          "actual_yield_mt_ha": 10.4023
+        },
+        {
+          "region_id": "NGA",
+          "year": 2004,
+          "base_value_mt_ha": 10.153937616279073,
+          "feature_values": {
+            "year": 2004
+          },
+          "shap_values_mt_ha": {
+            "year": 0.562171377076412
+          },
+          "predicted_yield_mt_ha": 10.71610899335549,
+          "actual_yield_mt_ha": 11.001101
+        },
+        {
+          "region_id": "NGA",
+          "year": 2005,
+          "base_value_mt_ha": 10.173191329545453,
+          "feature_values": {
+            "year": 2005
+          },
+          "shap_values_mt_ha": {
+            "year": 0.594379272463002
+          },
+          "predicted_yield_mt_ha": 10.767570602008455,
+          "actual_yield_mt_ha": 10.990201
+        },
+        {
+          "region_id": "NGA",
+          "year": 2006,
+          "base_value_mt_ha": 10.191347100000002,
+          "feature_values": {
+            "year": 2006
+          },
+          "shap_values_mt_ha": {
+            "year": 0.6224297272727275
+          },
+          "predicted_yield_mt_ha": 10.813776827272726,
+          "actual_yield_mt_ha": 12.0003
+        },
+        {
+          "region_id": "NGA",
+          "year": 2007,
+          "base_value_mt_ha": 10.23067216304348,
+          "feature_values": {
+            "year": 2007
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7133427543478259
+          },
+          "predicted_yield_mt_ha": 10.944014917391307,
+          "actual_yield_mt_ha": 11.2026005
+        },
+        {
+          "region_id": "NGA",
+          "year": 2008,
+          "base_value_mt_ha": 10.251351489361703,
+          "feature_values": {
+            "year": 2008
+          },
+          "shap_values_mt_ha": {
+            "year": 0.745025722479186
+          },
+          "predicted_yield_mt_ha": 10.996377211840887,
+          "actual_yield_mt_ha": 11.800401
+        },
+        {
+          "region_id": "NGA",
+          "year": 2009,
+          "base_value_mt_ha": 10.283623354166664,
+          "feature_values": {
+            "year": 2009
+          },
+          "shap_values_mt_ha": {
+            "year": 0.810798578457447
+          },
+          "predicted_yield_mt_ha": 11.094421932624115,
+          "actual_yield_mt_ha": 11.767901
+        },
+        {
+          "region_id": "NGA",
+          "year": 2010,
+          "base_value_mt_ha": 10.313914734693881,
+          "feature_values": {
+            "year": 2010
+          },
+          "shap_values_mt_ha": {
+            "year": 0.8685789005102041
+          },
+          "predicted_yield_mt_ha": 11.182493635204082,
+          "actual_yield_mt_ha": 12.215501
+        },
+        {
+          "region_id": "NGA",
+          "year": 2011,
+          "base_value_mt_ha": 10.35194646,
+          "feature_values": {
+            "year": 2011
+          },
+          "shap_values_mt_ha": {
+            "year": 0.9479309204081631
+          },
+          "predicted_yield_mt_ha": 11.29987738040817,
+          "actual_yield_mt_ha": 11.2108
+        },
+        {
+          "region_id": "NGA",
+          "year": 2012,
+          "base_value_mt_ha": 10.368786725490196,
+          "feature_values": {
+            "year": 2012
+          },
+          "shap_values_mt_ha": {
+            "year": 0.9612779552941179
+          },
+          "predicted_yield_mt_ha": 11.330064680784318,
+          "actual_yield_mt_ha": 7.9585004
+        },
+        {
+          "region_id": "NGA",
+          "year": 2013,
+          "base_value_mt_ha": 10.322435065384617,
+          "feature_values": {
+            "year": 2013
+          },
+          "shap_values_mt_ha": {
+            "year": 0.7852507459276018
+          },
+          "predicted_yield_mt_ha": 11.107685811312223,
+          "actual_yield_mt_ha": 7.0323
+        },
+        {
+          "region_id": "NGA",
+          "year": 2014,
+          "base_value_mt_ha": 10.260357045283016,
+          "feature_values": {
+            "year": 2014
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5693845820029029
+          },
+          "predicted_yield_mt_ha": 10.82974162728592,
+          "actual_yield_mt_ha": 7.6554003
+        },
+        {
+          "region_id": "NGA",
+          "year": 2015,
+          "base_value_mt_ha": 10.212117105555556,
+          "feature_values": {
+            "year": 2015
+          },
+          "shap_values_mt_ha": {
+            "year": 0.4035764449685536
+          },
+          "predicted_yield_mt_ha": 10.61569355052411,
+          "actual_yield_mt_ha": 7.2659
+        },
+        {
+          "region_id": "NGA",
+          "year": 2016,
+          "base_value_mt_ha": 10.15854952181818,
+          "feature_values": {
+            "year": 2016
+          },
+          "shap_values_mt_ha": {
+            "year": 0.22819818666666677
+          },
+          "predicted_yield_mt_ha": 10.386747708484847,
+          "actual_yield_mt_ha": 9.076301
+        },
+        {
+          "region_id": "NGA",
+          "year": 2017,
+          "base_value_mt_ha": 10.139223655357142,
+          "feature_values": {
+            "year": 2017
+          },
+          "shap_values_mt_ha": {
+            "year": 0.16207065204545476
+          },
+          "predicted_yield_mt_ha": 10.301294307402598,
+          "actual_yield_mt_ha": 9.073701
+        },
+        {
+          "region_id": "NGA",
+          "year": 2018,
+          "base_value_mt_ha": 10.120530275438597,
+          "feature_values": {
+            "year": 2018
+          },
+          "shap_values_mt_ha": {
+            "year": 0.10030382274436106
+          },
+          "predicted_yield_mt_ha": 10.220834098182959,
+          "actual_yield_mt_ha": 9.4038
+        },
+        {
+          "region_id": "NGA",
+          "year": 2019,
+          "base_value_mt_ha": 10.108172856896552,
+          "feature_values": {
+            "year": 2019
+          },
+          "shap_values_mt_ha": {
+            "year": 0.05977281460980065
+          },
+          "predicted_yield_mt_ha": 10.167945671506352,
+          "actual_yield_mt_ha": 5.8271003
+        },
+        {
+          "region_id": "NGA",
+          "year": 2020,
+          "base_value_mt_ha": 10.035612305084747,
+          "feature_values": {
+            "year": 2020
+          },
+          "shap_values_mt_ha": {
+            "year": -0.15993503793103442
+          },
+          "predicted_yield_mt_ha": 9.875677267153712,
+          "actual_yield_mt_ha": 5.7795005
+        },
+        {
+          "region_id": "NGA",
+          "year": 2021,
+          "base_value_mt_ha": 9.964677108333333,
+          "feature_values": {
+            "year": 2021
+          },
+          "shap_values_mt_ha": {
+            "year": -0.3674094602542374
+          },
+          "predicted_yield_mt_ha": 9.597267648079097,
+          "actual_yield_mt_ha": 5.8358
+        },
+        {
+          "region_id": "NGA",
+          "year": 2022,
+          "base_value_mt_ha": 9.89699059836066,
+          "feature_values": {
+            "year": 2022
+          },
+          "shap_values_mt_ha": {
+            "year": -0.5584227783606557
+          },
+          "predicted_yield_mt_ha": 9.338567820000002,
+          "actual_yield_mt_ha": 6.1092005
+        },
+        {
+          "region_id": "NGA",
+          "year": 2023,
+          "base_value_mt_ha": 9.83589720967742,
+          "feature_values": {
+            "year": 2023
+          },
+          "shap_values_mt_ha": {
+            "year": -0.723689306398731
+          },
+          "predicted_yield_mt_ha": 9.112207903278687,
+          "actual_yield_mt_ha": 6.1961
+        },
+        {
+          "region_id": "NGA",
+          "year": 2024,
+          "base_value_mt_ha": 9.778122650793655,
+          "feature_values": {
+            "year": 2024
+          },
+          "shap_values_mt_ha": {
+            "year": -0.8740387193548386
+          },
+          "predicted_yield_mt_ha": 8.90408393143882,
+          "actual_yield_mt_ha": 5.8405004
+        }
+      ]
+    },
+    "maize": {
+      "global_importance": [
+        {
+          "feature": "year",
+          "mean_abs_shap_mt_ha": 0.2995751982488239
+        }
+      ],
+      "local_values": [
+        {
+          "region_id": "NGA",
+          "year": 1965,
+          "base_value_mt_ha": 0.8684000374999999,
+          "feature_values": {
+            "year": 1965
+          },
+          "shap_values_mt_ha": {
+            "year": 0.0009000624999999743
+          },
+          "predicted_yield_mt_ha": 0.8693000999999999,
+          "actual_yield_mt_ha": 0.82620007
+        },
+        {
+          "region_id": "NGA",
+          "year": 1966,
+          "base_value_mt_ha": 0.859960044000001,
+          "feature_values": {
+            "year": 1966
+          },
+          "shap_values_mt_ha": {
+            "year": -0.02477994300000004
+          },
+          "predicted_yield_mt_ha": 0.8351801009999988,
+          "actual_yield_mt_ha": 0.85150003
+        },
+        {
+          "region_id": "NGA",
+          "year": 1967,
+          "base_value_mt_ha": 0.8585500416666676,
+          "feature_values": {
+            "year": 1967
+          },
+          "shap_values_mt_ha": {
+            "year": -0.020749969000000052
+          },
+          "predicted_yield_mt_ha": 0.8378000726666688,
+          "actual_yield_mt_ha": 0.8169001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1968,
+          "base_value_mt_ha": 0.8526000499999995,
+          "feature_values": {
+            "year": 1968
+          },
+          "shap_values_mt_ha": {
+            "year": -0.03267138142857144
+          },
+          "predicted_yield_mt_ha": 0.8199286685714284,
+          "actual_yield_mt_ha": 1.0283
+        },
+        {
+          "region_id": "NGA",
+          "year": 1969,
+          "base_value_mt_ha": 0.8745625437499989,
+          "feature_values": {
+            "year": 1969
+          },
+          "shap_values_mt_ha": {
+            "year": 0.041383945178571434
+          },
+          "predicted_yield_mt_ha": 0.9159464889285687,
+          "actual_yield_mt_ha": 0.9154001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1970,
+          "base_value_mt_ha": 0.8791000500000017,
+          "feature_values": {
+            "year": 1970
+          },
+          "shap_values_mt_ha": {
+            "year": 0.04580003166666669
+          },
+          "predicted_yield_mt_ha": 0.9249000816666673,
+          "actual_yield_mt_ha": 0.9959001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1971,
+          "base_value_mt_ha": 0.8907800550000005,
+          "feature_values": {
+            "year": 1971
+          },
+          "shap_values_mt_ha": {
+            "year": 0.07168004033333333
+          },
+          "predicted_yield_mt_ha": 0.9624600953333342,
+          "actual_yield_mt_ha": 1.046
+        },
+        {
+          "region_id": "NGA",
+          "year": 1972,
+          "base_value_mt_ha": 0.9048909590909062,
+          "feature_values": {
+            "year": 1972
+          },
+          "shap_values_mt_ha": {
+            "year": 0.10098001800000003
+          },
+          "predicted_yield_mt_ha": 1.0058709770909076,
+          "actual_yield_mt_ha": 0.57310003
+        },
+        {
+          "region_id": "NGA",
+          "year": 1973,
+          "base_value_mt_ha": 0.877241715,
+          "feature_values": {
+            "year": 1973
+          },
+          "shap_values_mt_ha": {
+            "year": 0.0012022827272727228
+          },
+          "predicted_yield_mt_ha": 0.8784439977272727,
+          "actual_yield_mt_ha": 0.6485
+        },
+        {
+          "region_id": "NGA",
+          "year": 1974,
+          "base_value_mt_ha": 0.8596461984615384,
+          "feature_values": {
+            "year": 1974
+          },
+          "shap_values_mt_ha": {
+            "year": -0.051769233461538465
+          },
+          "predicted_yield_mt_ha": 0.8078769650000002,
+          "actual_yield_mt_ha": 0.91190004
+        },
+        {
+          "region_id": "NGA",
+          "year": 1975,
+          "base_value_mt_ha": 0.8633786157142858,
+          "feature_values": {
+            "year": 1975
+          },
+          "shap_values_mt_ha": {
+            "year": -0.033176376923076914
+          },
+          "predicted_yield_mt_ha": 0.8302022387912089,
+          "actual_yield_mt_ha": 1.3718001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1976,
+          "base_value_mt_ha": 0.8972733813333349,
+          "feature_values": {
+            "year": 1976
+          },
+          "shap_values_mt_ha": {
+            "year": 0.07293143685714286
+          },
+          "predicted_yield_mt_ha": 0.9702048181904779,
+          "actual_yield_mt_ha": 1.1973001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1977,
+          "base_value_mt_ha": 0.9160250512499992,
+          "feature_values": {
+            "year": 1977
+          },
+          "shap_values_mt_ha": {
+            "year": 0.12007001699999995
+          },
+          "predicted_yield_mt_ha": 1.036095068249999,
+          "actual_yield_mt_ha": 1.0656
+        },
+        {
+          "region_id": "NGA",
+          "year": 1978,
+          "base_value_mt_ha": 0.9248235776470572,
+          "feature_values": {
+            "year": 1978
+          },
+          "shap_values_mt_ha": {
+            "year": 0.13233971183823537
+          },
+          "predicted_yield_mt_ha": 1.0571632894852954,
+          "actual_yield_mt_ha": 1.2678001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1979,
+          "base_value_mt_ha": 0.9438778288888869,
+          "feature_values": {
+            "year": 1979
+          },
+          "shap_values_mt_ha": {
+            "year": 0.17479805313725488
+          },
+          "predicted_yield_mt_ha": 1.1186758820261389,
+          "actual_yield_mt_ha": 1.1482
+        },
+        {
+          "region_id": "NGA",
+          "year": 1980,
+          "base_value_mt_ha": 0.9546316273684212,
+          "feature_values": {
+            "year": 1980
+          },
+          "shap_values_mt_ha": {
+            "year": 0.18865965350877198
+          },
+          "predicted_yield_mt_ha": 1.1432912808771931,
+          "actual_yield_mt_ha": 1.3161
+        },
+        {
+          "region_id": "NGA",
+          "year": 1981,
+          "base_value_mt_ha": 0.9727050460000015,
+          "feature_values": {
+            "year": 1981
+          },
+          "shap_values_mt_ha": {
+            "year": 0.22401394405263167
+          },
+          "predicted_yield_mt_ha": 1.1967189900526378,
+          "actual_yield_mt_ha": 1.6438001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1982,
+          "base_value_mt_ha": 1.0046619533333327,
+          "feature_values": {
+            "year": 1982
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2985500047142856
+          },
+          "predicted_yield_mt_ha": 1.3032119580476191,
+          "actual_yield_mt_ha": 1.3777
+        },
+        {
+          "region_id": "NGA",
+          "year": 1983,
+          "base_value_mt_ha": 1.021618228181815,
+          "feature_values": {
+            "year": 1983
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3222779197402598
+          },
+          "predicted_yield_mt_ha": 1.3438961479220737,
+          "actual_yield_mt_ha": 0.9707001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1984,
+          "base_value_mt_ha": 1.019404396521736,
+          "feature_values": {
+            "year": 1984
+          },
+          "shap_values_mt_ha": {
+            "year": 0.28761225782608696
+          },
+          "predicted_yield_mt_ha": 1.3070166543478265,
+          "actual_yield_mt_ha": 1.139
+        },
+        {
+          "region_id": "NGA",
+          "year": 1985,
+          "base_value_mt_ha": 1.0243875466666665,
+          "feature_values": {
+            "year": 1985
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2785940201086956
+          },
+          "predicted_yield_mt_ha": 1.3029815667753653,
+          "actual_yield_mt_ha": 1.1735001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1986,
+          "base_value_mt_ha": 1.0303520487999975,
+          "feature_values": {
+            "year": 1986
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27420000489999996
+          },
+          "predicted_yield_mt_ha": 1.3045520537000002,
+          "actual_yield_mt_ha": 1.2679001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1987,
+          "base_value_mt_ha": 1.0394885123076918,
+          "feature_values": {
+            "year": 1987
+          },
+          "shap_values_mt_ha": {
+            "year": 0.280517087353846
+          },
+          "predicted_yield_mt_ha": 1.3200055996615347,
+          "actual_yield_mt_ha": 1.3533001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1988,
+          "base_value_mt_ha": 1.0511111637037018,
+          "feature_values": {
+            "year": 1988
+          },
+          "shap_values_mt_ha": {
+            "year": 0.29460599803418824
+          },
+          "predicted_yield_mt_ha": 1.3457171617378947,
+          "actual_yield_mt_ha": 1.6401
+        },
+        {
+          "region_id": "NGA",
+          "year": 1989,
+          "base_value_mt_ha": 1.0721464792857134,
+          "feature_values": {
+            "year": 1989
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3366686592063492
+          },
+          "predicted_yield_mt_ha": 1.4088151384920593,
+          "actual_yield_mt_ha": 1.3950001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1990,
+          "base_value_mt_ha": 1.0832793627586241,
+          "feature_values": {
+            "year": 1990
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3468487814039409
+          },
+          "predicted_yield_mt_ha": 1.4301281441625662,
+          "actual_yield_mt_ha": 1.1301
+        },
+        {
+          "region_id": "NGA",
+          "year": 1991,
+          "base_value_mt_ha": 1.0848400506666636,
+          "feature_values": {
+            "year": 1991
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3284075930344827
+          },
+          "predicted_yield_mt_ha": 1.4132476437011476,
+          "actual_yield_mt_ha": 1.1299001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1992,
+          "base_value_mt_ha": 1.0862936006451633,
+          "feature_values": {
+            "year": 1992
+          },
+          "shap_values_mt_ha": {
+            "year": 0.31158065632258053
+          },
+          "predicted_yield_mt_ha": 1.3978742569677465,
+          "actual_yield_mt_ha": 1.1181
+        },
+        {
+          "region_id": "NGA",
+          "year": 1993,
+          "base_value_mt_ha": 1.0872875506249997,
+          "feature_values": {
+            "year": 1993
+          },
+          "shap_values_mt_ha": {
+            "year": 0.29508871524193564
+          },
+          "predicted_yield_mt_ha": 1.382376265866938,
+          "actual_yield_mt_ha": 1.1848001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1994,
+          "base_value_mt_ha": 1.0902424763636347,
+          "feature_values": {
+            "year": 1994
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2860693278977272
+          },
+          "predicted_yield_mt_ha": 1.3763118042613627,
+          "actual_yield_mt_ha": 1.2720001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1995,
+          "base_value_mt_ha": 1.095588288823528,
+          "feature_values": {
+            "year": 1995
+          },
+          "shap_values_mt_ha": {
+            "year": 0.28527915775401064
+          },
+          "predicted_yield_mt_ha": 1.3808674465775397,
+          "actual_yield_mt_ha": 1.2666
+        },
+        {
+          "region_id": "NGA",
+          "year": 1996,
+          "base_value_mt_ha": 1.1004743377142852,
+          "feature_values": {
+            "year": 1996
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2836356382689076
+          },
+          "predicted_yield_mt_ha": 1.3841099759831934,
+          "actual_yield_mt_ha": 1.3261
+        },
+        {
+          "region_id": "NGA",
+          "year": 1997,
+          "base_value_mt_ha": 1.1067417172222207,
+          "feature_values": {
+            "year": 1997
+          },
+          "shap_values_mt_ha": {
+            "year": 0.28668024133333336
+          },
+          "predicted_yield_mt_ha": 1.3934219585555532,
+          "actual_yield_mt_ha": 1.251
+        },
+        {
+          "region_id": "NGA",
+          "year": 1998,
+          "base_value_mt_ha": 1.11064058972973,
+          "feature_values": {
+            "year": 1998
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2828806295945945
+          },
+          "predicted_yield_mt_ha": 1.3935212193243238,
+          "actual_yield_mt_ha": 1.32
+        },
+        {
+          "region_id": "NGA",
+          "year": 1999,
+          "base_value_mt_ha": 1.1161500478947382,
+          "feature_values": {
+            "year": 1999
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2845205499004267
+          },
+          "predicted_yield_mt_ha": 1.4006705977951626,
+          "actual_yield_mt_ha": 1.5998001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2000,
+          "base_value_mt_ha": 1.1285513312820505,
+          "feature_values": {
+            "year": 2000
+          },
+          "shap_values_mt_ha": {
+            "year": 0.30713360263157913
+          },
+          "predicted_yield_mt_ha": 1.4356849339136275,
+          "actual_yield_mt_ha": 1.3001001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2001,
+          "base_value_mt_ha": 1.1328400505000005,
+          "feature_values": {
+            "year": 2001
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3046430801538462
+          },
+          "predicted_yield_mt_ha": 1.4374831306538454,
+          "actual_yield_mt_ha": 1.3999001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2002,
+          "base_value_mt_ha": 1.1393537102439026,
+          "feature_values": {
+            "year": 2002
+          },
+          "shap_values_mt_ha": {
+            "year": 0.30932342132926843
+          },
+          "predicted_yield_mt_ha": 1.4486771315731737,
+          "actual_yield_mt_ha": 1.4899001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2003,
+          "base_value_mt_ha": 1.147700052857143,
+          "feature_values": {
+            "year": 2003
+          },
+          "shap_values_mt_ha": {
+            "year": 0.31963276243902433
+          },
+          "predicted_yield_mt_ha": 1.4673328152961673,
+          "actual_yield_mt_ha": 1.4999001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2004,
+          "base_value_mt_ha": 1.1558907516279078,
+          "feature_values": {
+            "year": 2004
+          },
+          "shap_values_mt_ha": {
+            "year": 0.32933821863787377
+          },
+          "predicted_yield_mt_ha": 1.48522897026578,
+          "actual_yield_mt_ha": 1.6002
+        },
+        {
+          "region_id": "NGA",
+          "year": 2005,
+          "base_value_mt_ha": 1.1659886890909092,
+          "feature_values": {
+            "year": 2005
+          },
+          "shap_values_mt_ha": {
+            "year": 0.34466211199788577
+          },
+          "predicted_yield_mt_ha": 1.5106508010887936,
+          "actual_yield_mt_ha": 1.6598002
+        },
+        {
+          "region_id": "NGA",
+          "year": 2006,
+          "base_value_mt_ha": 1.1769622782222235,
+          "feature_values": {
+            "year": 2006
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3622645633030304
+          },
+          "predicted_yield_mt_ha": 1.5392268415252524,
+          "actual_yield_mt_ha": 1.8182
+        },
+        {
+          "region_id": "NGA",
+          "year": 2007,
+          "base_value_mt_ha": 1.190902228695652,
+          "feature_values": {
+            "year": 2007
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3883337815362319
+          },
+          "predicted_yield_mt_ha": 1.5792360102318845,
+          "actual_yield_mt_ha": 1.7049001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2008,
+          "base_value_mt_ha": 1.2018383536170205,
+          "feature_values": {
+            "year": 2008
+          },
+          "shap_values_mt_ha": {
+            "year": 0.40461731453284
+          },
+          "predicted_yield_mt_ha": 1.6064556681498559,
+          "actual_yield_mt_ha": 1.9571
+        },
+        {
+          "region_id": "NGA",
+          "year": 2009,
+          "base_value_mt_ha": 1.21757297125,
+          "feature_values": {
+            "year": 2009
+          },
+          "shap_values_mt_ha": {
+            "year": 0.4349621126595745
+          },
+          "predicted_yield_mt_ha": 1.6525350839095765,
+          "actual_yield_mt_ha": 2.1961002
+        },
+        {
+          "region_id": "NGA",
+          "year": 2010,
+          "base_value_mt_ha": 1.2375429146938757,
+          "feature_values": {
+            "year": 2010
+          },
+          "shap_values_mt_ha": {
+            "year": 0.47711838737244894
+          },
+          "predicted_yield_mt_ha": 1.7146613020663253,
+          "actual_yield_mt_ha": 1.8502
+        },
+        {
+          "region_id": "NGA",
+          "year": 2011,
+          "base_value_mt_ha": 1.249796056400001,
+          "feature_values": {
+            "year": 2011
+          },
+          "shap_values_mt_ha": {
+            "year": 0.4947930769959185
+          },
+          "predicted_yield_mt_ha": 1.7445891333959196,
+          "actual_yield_mt_ha": 1.6271001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2012,
+          "base_value_mt_ha": 1.2571941749019615,
+          "feature_values": {
+            "year": 2012
+          },
+          "shap_values_mt_ha": {
+            "year": 0.4975837824235295
+          },
+          "predicted_yield_mt_ha": 1.7547779573254871,
+          "actual_yield_mt_ha": 1.5118002
+        },
+        {
+          "region_id": "NGA",
+          "year": 2013,
+          "base_value_mt_ha": 1.2620904446153816,
+          "feature_values": {
+            "year": 2013
+          },
+          "shap_values_mt_ha": {
+            "year": 0.49313475377828037
+          },
+          "predicted_yield_mt_ha": 1.75522519839366,
+          "actual_yield_mt_ha": 1.4616001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2014,
+          "base_value_mt_ha": 1.2658547777358464,
+          "feature_values": {
+            "year": 2014
+          },
+          "shap_values_mt_ha": {
+            "year": 0.4858188945065314
+          },
+          "predicted_yield_mt_ha": 1.751673672242383,
+          "actual_yield_mt_ha": 1.7002001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2015,
+          "base_value_mt_ha": 1.2738982096296283,
+          "feature_values": {
+            "year": 2015
+          },
+          "shap_values_mt_ha": {
+            "year": 0.49195589779874205
+          },
+          "predicted_yield_mt_ha": 1.7658541074283747,
+          "actual_yield_mt_ha": 1.7188002
+        },
+        {
+          "region_id": "NGA",
+          "year": 2016,
+          "base_value_mt_ha": 1.2819873367272692,
+          "feature_values": {
+            "year": 2016
+          },
+          "shap_values_mt_ha": {
+            "year": 0.4983339737171718
+          },
+          "predicted_yield_mt_ha": 1.7803213104444424,
+          "actual_yield_mt_ha": 1.7837
+        },
+        {
+          "region_id": "NGA",
+          "year": 2017,
+          "base_value_mt_ha": 1.2909464914285707,
+          "feature_values": {
+            "year": 2017
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5074137959025975
+          },
+          "predicted_yield_mt_ha": 1.798360287331171,
+          "actual_yield_mt_ha": 1.6641
+        },
+        {
+          "region_id": "NGA",
+          "year": 2018,
+          "base_value_mt_ha": 1.2974930442105261,
+          "feature_values": {
+            "year": 2018
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5092494614097743
+          },
+          "predicted_yield_mt_ha": 1.8067425056202993,
+          "actual_yield_mt_ha": 1.6716001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2019,
+          "base_value_mt_ha": 1.3039431658620728,
+          "feature_values": {
+            "year": 2019
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5110395001088931
+          },
+          "predicted_yield_mt_ha": 1.814982665970966,
+          "actual_yield_mt_ha": 1.8572
+        },
+        {
+          "region_id": "NGA",
+          "year": 2020,
+          "base_value_mt_ha": 1.3133204003389807,
+          "feature_values": {
+            "year": 2020
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5218478306545882
+          },
+          "predicted_yield_mt_ha": 1.8351682309935669,
+          "actual_yield_mt_ha": 2.0506003
+        },
+        {
+          "region_id": "NGA",
+          "year": 2021,
+          "base_value_mt_ha": 1.3256083986666667,
+          "feature_values": {
+            "year": 2021
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5413168979491526
+          },
+          "predicted_yield_mt_ha": 1.8669252966158183,
+          "actual_yield_mt_ha": 2.0538
+        },
+        {
+          "region_id": "NGA",
+          "year": 2022,
+          "base_value_mt_ha": 1.33754596590164,
+          "feature_values": {
+            "year": 2022
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5593815046393442
+          },
+          "predicted_yield_mt_ha": 1.8969274705409873,
+          "actual_yield_mt_ha": 2.2326002
+        },
+        {
+          "region_id": "NGA",
+          "year": 2023,
+          "base_value_mt_ha": 1.351982324516129,
+          "feature_values": {
+            "year": 2023
+          },
+          "shap_values_mt_ha": {
+            "year": 0.584646015817028
+          },
+          "predicted_yield_mt_ha": 1.9366283403331508,
+          "actual_yield_mt_ha": 1.9391
+        },
+        {
+          "region_id": "NGA",
+          "year": 2024,
+          "base_value_mt_ha": 1.3613016526984154,
+          "feature_values": {
+            "year": 2024
+          },
+          "shap_values_mt_ha": {
+            "year": 0.5940438093855606
+          },
+          "predicted_yield_mt_ha": 1.9553454620839759,
+          "actual_yield_mt_ha": 2.0298002
+        }
+      ]
+    },
+    "sorghum": {
+      "global_importance": [
+        {
+          "feature": "year",
+          "mean_abs_shap_mt_ha": 0.23332873930832182
+        }
+      ],
+      "local_values": [
+        {
+          "region_id": "NGA",
+          "year": 1965,
+          "base_value_mt_ha": 0.8331500249999948,
+          "feature_values": {
+            "year": 1965
+          },
+          "shap_values_mt_ha": {
+            "year": -0.10554998499999997
+          },
+          "predicted_yield_mt_ha": 0.7276000399999987,
+          "actual_yield_mt_ha": 0.71330005
+        },
+        {
+          "region_id": "NGA",
+          "year": 1966,
+          "base_value_mt_ha": 0.8091800299999932,
+          "feature_values": {
+            "year": 1966
+          },
+          "shap_values_mt_ha": {
+            "year": -0.13523997600000007
+          },
+          "predicted_yield_mt_ha": 0.6739400539999991,
+          "actual_yield_mt_ha": 0.6806
+        },
+        {
+          "region_id": "NGA",
+          "year": 1967,
+          "base_value_mt_ha": 0.787750024999994,
+          "feature_values": {
+            "year": 1967
+          },
+          "shap_values_mt_ha": {
+            "year": -0.15444999900000003
+          },
+          "predicted_yield_mt_ha": 0.6333000259999864,
+          "actual_yield_mt_ha": 0.71570003
+        },
+        {
+          "region_id": "NGA",
+          "year": 1968,
+          "base_value_mt_ha": 0.7774571685714307,
+          "feature_values": {
+            "year": 1968
+          },
+          "shap_values_mt_ha": {
+            "year": -0.14119999714285716
+          },
+          "predicted_yield_mt_ha": 0.6362571714285679,
+          "actual_yield_mt_ha": 0.6298
+        },
+        {
+          "region_id": "NGA",
+          "year": 1969,
+          "base_value_mt_ha": 0.759000022500004,
+          "feature_values": {
+            "year": 1969
+          },
+          "shap_values_mt_ha": {
+            "year": -0.1612714360714286
+          },
+          "predicted_yield_mt_ha": 0.5977285864285733,
+          "actual_yield_mt_ha": 0.5241
+        },
+        {
+          "region_id": "NGA",
+          "year": 1970,
+          "base_value_mt_ha": 0.7329000200000024,
+          "feature_values": {
+            "year": 1970
+          },
+          "shap_values_mt_ha": {
+            "year": -0.20373334666666665
+          },
+          "predicted_yield_mt_ha": 0.5291666733333358,
+          "actual_yield_mt_ha": 0.7091
+        },
+        {
+          "region_id": "NGA",
+          "year": 1971,
+          "base_value_mt_ha": 0.730520018,
+          "feature_values": {
+            "year": 1971
+          },
+          "shap_values_mt_ha": {
+            "year": -0.17012668333333336
+          },
+          "predicted_yield_mt_ha": 0.5603933346666636,
+          "actual_yield_mt_ha": 0.70430005
+        },
+        {
+          "region_id": "NGA",
+          "year": 1972,
+          "base_value_mt_ha": 0.7281363845454578,
+          "feature_values": {
+            "year": 1972
+          },
+          "shap_values_mt_ha": {
+            "year": -0.1463454594545455
+          },
+          "predicted_yield_mt_ha": 0.5817909250909139,
+          "actual_yield_mt_ha": 0.60620004
+        },
+        {
+          "region_id": "NGA",
+          "year": 1973,
+          "base_value_mt_ha": 0.7179750224999992,
+          "feature_values": {
+            "year": 1973
+          },
+          "shap_values_mt_ha": {
+            "year": -0.15243863568181815
+          },
+          "predicted_yield_mt_ha": 0.5655363868181809,
+          "actual_yield_mt_ha": 0.60120004
+        },
+        {
+          "region_id": "NGA",
+          "year": 1974,
+          "base_value_mt_ha": 0.708992331538461,
+          "feature_values": {
+            "year": 1974
+          },
+          "shap_values_mt_ha": {
+            "year": -0.15593461076923076
+          },
+          "predicted_yield_mt_ha": 0.5530577207692318,
+          "actual_yield_mt_ha": 1.0174
+        },
+        {
+          "region_id": "NGA",
+          "year": 1975,
+          "base_value_mt_ha": 0.7310214507142874,
+          "feature_values": {
+            "year": 1975
+          },
+          "shap_values_mt_ha": {
+            "year": -0.06757088027472523
+          },
+          "predicted_yield_mt_ha": 0.663450570439565,
+          "actual_yield_mt_ha": 1.0702
+        },
+        {
+          "region_id": "NGA",
+          "year": 1976,
+          "base_value_mt_ha": 0.7536333540000002,
+          "feature_values": {
+            "year": 1976
+          },
+          "shap_values_mt_ha": {
+            "year": 0.009274280285714297
+          },
+          "predicted_yield_mt_ha": 0.7629076342857144,
+          "actual_yield_mt_ha": 0.60890007
+        },
+        {
+          "region_id": "NGA",
+          "year": 1977,
+          "base_value_mt_ha": 0.7445875237499999,
+          "feature_values": {
+            "year": 1977
+          },
+          "shap_values_mt_ha": {
+            "year": -0.01902249549999999
+          },
+          "predicted_yield_mt_ha": 0.7255650282499992,
+          "actual_yield_mt_ha": 0.94430006
+        },
+        {
+          "region_id": "NGA",
+          "year": 1978,
+          "base_value_mt_ha": 0.7563353199999998,
+          "feature_values": {
+            "year": 1978
+          },
+          "shap_values_mt_ha": {
+            "year": 0.018458833897058838
+          },
+          "predicted_yield_mt_ha": 0.7747941538970586,
+          "actual_yield_mt_ha": 0.70170003
+        },
+        {
+          "region_id": "NGA",
+          "year": 1979,
+          "base_value_mt_ha": 0.7533000261111111,
+          "feature_values": {
+            "year": 1979
+          },
+          "shap_values_mt_ha": {
+            "year": 0.007301970686274519
+          },
+          "predicted_yield_mt_ha": 0.7606019967973856,
+          "actual_yield_mt_ha": 1.0413
+        },
+        {
+          "region_id": "NGA",
+          "year": 1980,
+          "base_value_mt_ha": 0.7684579194736845,
+          "feature_values": {
+            "year": 1980
+          },
+          "shap_values_mt_ha": {
+            "year": 0.052007022280701753
+          },
+          "predicted_yield_mt_ha": 0.8204649417543859,
+          "actual_yield_mt_ha": 1.1229001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1981,
+          "base_value_mt_ha": 0.7861800284999987,
+          "feature_values": {
+            "year": 1981
+          },
+          "shap_values_mt_ha": {
+            "year": 0.09997264713157897
+          },
+          "predicted_yield_mt_ha": 0.8861526756315783,
+          "actual_yield_mt_ha": 1.6200001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1982,
+          "base_value_mt_ha": 0.8258857461904796,
+          "feature_values": {
+            "year": 1982
+          },
+          "shap_values_mt_ha": {
+            "year": 0.20956859571428565
+          },
+          "predicted_yield_mt_ha": 1.0354543419047673,
+          "actual_yield_mt_ha": 1.6332
+        },
+        {
+          "region_id": "NGA",
+          "year": 1983,
+          "base_value_mt_ha": 0.862581848636367,
+          "feature_values": {
+            "year": 1983
+          },
+          "shap_values_mt_ha": {
+            "year": 0.30060521253246747
+          },
+          "predicted_yield_mt_ha": 1.1631870611688342,
+          "actual_yield_mt_ha": 1.6202
+        },
+        {
+          "region_id": "NGA",
+          "year": 1984,
+          "base_value_mt_ha": 0.8955217682608705,
+          "feature_values": {
+            "year": 1984
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3732853877075098
+          },
+          "predicted_yield_mt_ha": 1.268807155968375,
+          "actual_yield_mt_ha": 1.0449001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1985,
+          "base_value_mt_ha": 0.9017458654166646,
+          "feature_values": {
+            "year": 1985
+          },
+          "shap_values_mt_ha": {
+            "year": 0.36085056353260864
+          },
+          "predicted_yield_mt_ha": 1.2625964289492728,
+          "actual_yield_mt_ha": 1.0101
+        },
+        {
+          "region_id": "NGA",
+          "year": 1986,
+          "base_value_mt_ha": 0.9060800307999983,
+          "feature_values": {
+            "year": 1986
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3449850146
+          },
+          "predicted_yield_mt_ha": 1.2510650453999972,
+          "actual_yield_mt_ha": 1.054
+        },
+        {
+          "region_id": "NGA",
+          "year": 1987,
+          "base_value_mt_ha": 0.9117692603846166,
+          "feature_values": {
+            "year": 1987
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3355153945384614
+          },
+          "predicted_yield_mt_ha": 1.247284654923078,
+          "actual_yield_mt_ha": 1.0631
+        },
+        {
+          "region_id": "NGA",
+          "year": 1988,
+          "base_value_mt_ha": 0.9173741025925892,
+          "feature_values": {
+            "year": 1988
+          },
+          "shap_values_mt_ha": {
+            "year": 0.32747692897435904
+          },
+          "predicted_yield_mt_ha": 1.2448510315669452,
+          "actual_yield_mt_ha": 1.085
+        },
+        {
+          "region_id": "NGA",
+          "year": 1989,
+          "base_value_mt_ha": 0.9233607417857144,
+          "feature_values": {
+            "year": 1989
+          },
+          "shap_values_mt_ha": {
+            "year": 0.3220456373412698
+          },
+          "predicted_yield_mt_ha": 1.2454063791269832,
+          "actual_yield_mt_ha": 0.97520006
+        },
+        {
+          "region_id": "NGA",
+          "year": 1990,
+          "base_value_mt_ha": 0.9251483044827609,
+          "feature_values": {
+            "year": 1990
+          },
+          "shap_values_mt_ha": {
+            "year": 0.30519828147783257
+          },
+          "predicted_yield_mt_ha": 1.2303465859605893,
+          "actual_yield_mt_ha": 1.0
+        },
+        {
+          "region_id": "NGA",
+          "year": 1991,
+          "base_value_mt_ha": 0.9276433610000012,
+          "feature_values": {
+            "year": 1991
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2923368989310343
+          },
+          "predicted_yield_mt_ha": 1.2199802599310345,
+          "actual_yield_mt_ha": 0.9691
+        },
+        {
+          "region_id": "NGA",
+          "year": 1992,
+          "base_value_mt_ha": 0.9289806719354843,
+          "feature_values": {
+            "year": 1992
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2774883866451612
+          },
+          "predicted_yield_mt_ha": 1.2064690585806517,
+          "actual_yield_mt_ha": 1.0795001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1993,
+          "base_value_mt_ha": 0.9336844040625003,
+          "feature_values": {
+            "year": 1993
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27425655886088723
+          },
+          "predicted_yield_mt_ha": 1.2079409629233915,
+          "actual_yield_mt_ha": 1.0796
+        },
+        {
+          "region_id": "NGA",
+          "year": 1994,
+          "base_value_mt_ha": 0.9381060887878796,
+          "feature_values": {
+            "year": 1994
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2709000034090909
+          },
+          "predicted_yield_mt_ha": 1.2090060921969723,
+          "actual_yield_mt_ha": 1.08
+        },
+        {
+          "region_id": "NGA",
+          "year": 1995,
+          "base_value_mt_ha": 0.9422794391176481,
+          "feature_values": {
+            "year": 1995
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2674847600802138
+          },
+          "predicted_yield_mt_ha": 1.2097641991978634,
+          "actual_yield_mt_ha": 1.148
+        },
+        {
+          "region_id": "NGA",
+          "year": 1996,
+          "base_value_mt_ha": 0.9481571694285726,
+          "feature_values": {
+            "year": 1996
+          },
+          "shap_values_mt_ha": {
+            "year": 0.269833107579832
+          },
+          "predicted_yield_mt_ha": 1.2179902770084041,
+          "actual_yield_mt_ha": 1.1442
+        },
+        {
+          "region_id": "NGA",
+          "year": 1997,
+          "base_value_mt_ha": 0.9536028036111119,
+          "feature_values": {
+            "year": 1997
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27117928192857144
+          },
+          "predicted_yield_mt_ha": 1.2247820855396832,
+          "actual_yield_mt_ha": 1.1075001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1998,
+          "base_value_mt_ha": 0.9577621900000004,
+          "feature_values": {
+            "year": 1998
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2689991015315314
+          },
+          "predicted_yield_mt_ha": 1.2267612915315347,
+          "actual_yield_mt_ha": 1.1328001
+        },
+        {
+          "region_id": "NGA",
+          "year": 1999,
+          "base_value_mt_ha": 0.962368450789473,
+          "feature_values": {
+            "year": 1999
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2686600364509246
+          },
+          "predicted_yield_mt_ha": 1.2310284872403976,
+          "actual_yield_mt_ha": 1.1261001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2000,
+          "base_value_mt_ha": 0.9665666982051278,
+          "feature_values": {
+            "year": 2000
+          },
+          "shap_values_mt_ha": {
+            "year": 0.26747734093117415
+          },
+          "predicted_yield_mt_ha": 1.2340440391363003,
+          "actual_yield_mt_ha": 1.12
+        },
+        {
+          "region_id": "NGA",
+          "year": 2001,
+          "base_value_mt_ha": 0.9704025307500004,
+          "feature_values": {
+            "year": 2001
+          },
+          "shap_values_mt_ha": {
+            "year": 0.26561097151923074
+          },
+          "predicted_yield_mt_ha": 1.2360135022692305,
+          "actual_yield_mt_ha": 1.1
+        },
+        {
+          "region_id": "NGA",
+          "year": 2002,
+          "base_value_mt_ha": 0.973563444634145,
+          "feature_values": {
+            "year": 2002
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2621370804146342
+          },
+          "predicted_yield_mt_ha": 1.2357005250487774,
+          "actual_yield_mt_ha": 1.1
+        },
+        {
+          "region_id": "NGA",
+          "year": 2003,
+          "base_value_mt_ha": 0.9765738388095251,
+          "feature_values": {
+            "year": 2003
+          },
+          "shap_values_mt_ha": {
+            "year": 0.25868554482578393
+          },
+          "predicted_yield_mt_ha": 1.2352593836353094,
+          "actual_yield_mt_ha": 1.1559001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2004,
+          "base_value_mt_ha": 0.9807442169767455,
+          "feature_values": {
+            "year": 2004
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2591647935215946
+          },
+          "predicted_yield_mt_ha": 1.2399090104983372,
+          "actual_yield_mt_ha": 1.22
+        },
+        {
+          "region_id": "NGA",
+          "year": 2005,
+          "base_value_mt_ha": 0.9861818484090925,
+          "feature_values": {
+            "year": 2005
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2636974699312896
+          },
+          "predicted_yield_mt_ha": 1.2498793183403833,
+          "actual_yield_mt_ha": 1.2600001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2006,
+          "base_value_mt_ha": 0.9922666984444426,
+          "feature_values": {
+            "year": 2006
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27023213248484856
+          },
+          "predicted_yield_mt_ha": 1.2624988309292924,
+          "actual_yield_mt_ha": 1.35
+        },
+        {
+          "region_id": "NGA",
+          "year": 2007,
+          "base_value_mt_ha": 1.000043509347826,
+          "feature_values": {
+            "year": 2007
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2818133420434782
+          },
+          "predicted_yield_mt_ha": 1.2818568513913036,
+          "actual_yield_mt_ha": 1.1595
+        },
+        {
+          "region_id": "NGA",
+          "year": 2008,
+          "base_value_mt_ha": 1.0034362006382977,
+          "feature_values": {
+            "year": 2008
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27999935880666044
+          },
+          "predicted_yield_mt_ha": 1.283435559444957,
+          "actual_yield_mt_ha": 1.2233001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2009,
+          "base_value_mt_ha": 1.0080166985416668,
+          "feature_values": {
+            "year": 2009
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2820742125664894
+          },
+          "predicted_yield_mt_ha": 1.2900909111081553,
+          "actual_yield_mt_ha": 1.1145
+        },
+        {
+          "region_id": "NGA",
+          "year": 2010,
+          "base_value_mt_ha": 1.010189827142856,
+          "feature_values": {
+            "year": 2010
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27708036520408175
+          },
+          "predicted_yield_mt_ha": 1.2872701923469378,
+          "actual_yield_mt_ha": 1.4397
+        },
+        {
+          "region_id": "NGA",
+          "year": 2011,
+          "base_value_mt_ha": 1.0187800305999986,
+          "feature_values": {
+            "year": 2011
+          },
+          "shap_values_mt_ha": {
+            "year": 0.29176776096734697
+          },
+          "predicted_yield_mt_ha": 1.3105477915673447,
+          "actual_yield_mt_ha": 1.2206
+        },
+        {
+          "region_id": "NGA",
+          "year": 2012,
+          "base_value_mt_ha": 1.022737284901961,
+          "feature_values": {
+            "year": 2012
+          },
+          "shap_values_mt_ha": {
+            "year": 0.29219765089411764
+          },
+          "predicted_yield_mt_ha": 1.314934935796078,
+          "actual_yield_mt_ha": 1.1445
+        },
+        {
+          "region_id": "NGA",
+          "year": 2013,
+          "base_value_mt_ha": 1.0250788755769236,
+          "feature_values": {
+            "year": 2013
+          },
+          "shap_values_mt_ha": {
+            "year": 0.28798405173076913
+          },
+          "predicted_yield_mt_ha": 1.3130629273076906,
+          "actual_yield_mt_ha": 0.97270006
+        },
+        {
+          "region_id": "NGA",
+          "year": 2014,
+          "base_value_mt_ha": 1.024090596037734,
+          "feature_values": {
+            "year": 2014
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27415189040638605
+          },
+          "predicted_yield_mt_ha": 1.2982424864441207,
+          "actual_yield_mt_ha": 1.2071
+        },
+        {
+          "region_id": "NGA",
+          "year": 2015,
+          "base_value_mt_ha": 1.027479659074075,
+          "feature_values": {
+            "year": 2015
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2741653057966457
+          },
+          "predicted_yield_mt_ha": 1.3016449648707216,
+          "actual_yield_mt_ha": 1.1875
+        },
+        {
+          "region_id": "NGA",
+          "year": 2016,
+          "base_value_mt_ha": 1.0303891198181816,
+          "feature_values": {
+            "year": 2016
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27292404054545466
+          },
+          "predicted_yield_mt_ha": 1.3033131603636363,
+          "actual_yield_mt_ha": 1.3809001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2017,
+          "base_value_mt_ha": 1.0366482444642848,
+          "feature_values": {
+            "year": 2017
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2819541273214286
+          },
+          "predicted_yield_mt_ha": 1.3186023717857154,
+          "actual_yield_mt_ha": 1.1923001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2018,
+          "base_value_mt_ha": 1.0393789787719285,
+          "feature_values": {
+            "year": 2018
+          },
+          "shap_values_mt_ha": {
+            "year": 0.28025320296992484
+          },
+          "predicted_yield_mt_ha": 1.3196321817418522,
+          "actual_yield_mt_ha": 1.2081001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2019,
+          "base_value_mt_ha": 1.0422879636206908,
+          "feature_values": {
+            "year": 2019
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27931625396551724
+          },
+          "predicted_yield_mt_ha": 1.3216042175862093,
+          "actual_yield_mt_ha": 1.2349001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2020,
+          "base_value_mt_ha": 1.045552576101695,
+          "feature_values": {
+            "year": 2020
+          },
+          "shap_values_mt_ha": {
+            "year": 0.27964174381648166
+          },
+          "predicted_yield_mt_ha": 1.3251943199181788,
+          "actual_yield_mt_ha": 1.1364001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2021,
+          "base_value_mt_ha": 1.0470667015000004,
+          "feature_values": {
+            "year": 2021
+          },
+          "shap_values_mt_ha": {
+            "year": 0.2748627285508475
+          },
+          "predicted_yield_mt_ha": 1.3219294300508473,
+          "actual_yield_mt_ha": 1.1340001
+        },
+        {
+          "region_id": "NGA",
+          "year": 2022,
+          "base_value_mt_ha": 1.048491839180329,
+          "feature_values": {
+            "year": 2022
+          },
+          "shap_values_mt_ha": {
+            "year": 0.270126248852459
+          },
+          "predicted_yield_mt_ha": 1.318618088032789,
+          "actual_yield_mt_ha": 1.1941
+        },
+        {
+          "region_id": "NGA",
+          "year": 2023,
+          "base_value_mt_ha": 1.0508403579032262,
+          "feature_values": {
+            "year": 2023
+          },
+          "shap_values_mt_ha": {
+            "year": 0.26845805505817033
+          },
+          "predicted_yield_mt_ha": 1.3192984129613983,
+          "actual_yield_mt_ha": 1.1232
+        },
+        {
+          "region_id": "NGA",
+          "year": 2024,
+          "base_value_mt_ha": 1.0519889236507929,
+          "feature_values": {
+            "year": 2024
+          },
+          "shap_values_mt_ha": {
+            "year": 0.26338127436251924
+          },
+          "predicted_yield_mt_ha": 1.3153701980133121,
+          "actual_yield_mt_ha": 1.0656
+        }
+      ]
+    }
+  }
+}

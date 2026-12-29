@@ -231,9 +231,12 @@ def fetch_weather(
     try:
         for fetch in (_fetch_open_meteo, _fetch_nasa_power):
             try:
-                return fetch(boundaries, http)
+                weather = fetch(boundaries, http)
+                if failures:
+                    weather["lineage"]["fallback_errors"] = failures
+                return weather
             except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
-                failures.append(f"{fetch.__name__}: {exc}")
+                failures.append(f"{fetch.__name__}: {type(exc).__name__}: {exc}")
         if cache_path.exists():
             cached = json.loads(cache_path.read_text(encoding="utf-8"))
             cached["lineage"]["data_status"] = "Cached Data"

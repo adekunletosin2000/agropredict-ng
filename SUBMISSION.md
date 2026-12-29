@@ -1,6 +1,6 @@
 # AgroPredict-NG — Submission Summary
 
-**Status:** Portfolio / post-deadline prototype. The December 28, 2026 Festivity With Data deadline has passed; no organizer extension is known. No public deployment has been made.
+**Status:** Portfolio / post-deadline prototype. The December 28, 2026 Festivity With Data deadline has passed; no organizer extension is known. The public Render frontend is [https://agropredict-ng.onrender.com](https://agropredict-ng.onrender.com); its data endpoints still require a redeploy with the bundled files described below.
 
 ## Architecture
 
@@ -17,15 +17,23 @@ flowchart LR
   CACHE --> CV[Temporal CV / held-out-region CV when labels allow]
   CV --> METRICS[artifacts/metrics.json]
   CV --> SHAP[artifacts/shap_summary.json]
+  YIELD --> IMAGE[Versioned public-source caches]
+  WX --> IMAGE
+  METRICS --> IMAGE
+  SHAP --> IMAGE
+  IMAGE --> CONTAINER[Single-container image]
   METRICS --> API[FastAPI + static UI]
   SHAP --> API
   WX --> API
-  API --> WEB[Single container · one Render PORT]
+  CONTAINER --> API
+  API --> WEB[Single Render PORT]
 ```
 
 ## Current reproducible run
 
 Yield source: **Our World in Data Grapher, FAO-derived crop-yield datasets, Nigeria (`Alternative Public Data`)**, because the FAOSTAT endpoint returned HTTP 521 and the bulk archive returned HTTP 403. The source returned 64 annual observations per crop for 1961–2024. The run generated 180 out-of-fold predictions (60 per crop, test years 1965–2024) with `artifacts/metrics.json` and `artifacts/shap_summary.json`.
+
+The latest fetch confirmed the FAOSTAT QCL API error as HTTP 521; the successful OWID fallback's exact failure text is recorded in `lineage.source_details.fallback_errors`. The geoBoundaries Nigeria ADM1 request and Open-Meteo ERA5 archive both succeeded live for six states (2015–2025). No synthetic metrics, weather rows, or geometries were generated.
 
 | Crop | Trend R² | Trend MAE (MT/ha) | Trend RMSE (MT/ha) | Training-mean R² | OOF rows |
 |---|---:|---:|---:|---:|---:|
@@ -57,10 +65,12 @@ npm run build
 
 The yield fetcher uses an intentional local CSV if present, otherwise FAOSTAT, Our World in Data fallback, then a validated cache. CSV fields and optional licensing metadata are described in [data/raw/README.md](./data/raw/README.md). Weather tries Open-Meteo then NASA POWER and finally the existing cache. Cache/status, URLs, license notes, and coverage are carried into lineage.
 
+The Docker build bundles `data/cache/faostat_nigeria_yields.json`, `data/cache/nigeria_adm1.geojson` and its metadata sidecar, `data/cache/nigeria_weather.json`, `artifacts/metrics.json`, and `artifacts/shap_summary.json`. These verified public-source files are allowlisted by `.gitignore` and `.dockerignore`; user-provided `data/raw/` drops are excluded from the image. Regenerate them with the fetch and training commands above before building the image.
+
 ## Limitations and deployment
 
 - Current yield labels are national Nigeria observations; no verified state/LGA yield or harvested-area series was available.
 - The year-only linear trend is an intentionally simple benchmark; R² for cassava and sorghum show modest fit. Do not interpret these as prediction promises.
 - Weather is observed state-level climate, not calibrated crop-risk or flood forecasts. No weather-conditioned yield model, fertilizer advice, or causal simulator is enabled.
 - The attribution artifact covers only calendar year.
-- Deployment is **not live**: no hosting account, credentials, or public URL were supplied. The root Dockerfile now builds the Vite app and serves its static files from FastAPI on the same runtime `PORT` (default 8000, one worker). `HEAD /` is covered by a test. Docker CLI was unavailable here, so the image itself was not built or run.
+- Live status checked December 29, 2026: `https://agropredict-ng.onrender.com/` and `/health` return HTTP 200; `/metrics`, `/shap`, `/regions`, and `/weather` return HTTP 503 because the running image lacks those files. This checkout now contains the verified caches and artifacts for the next build, but was not deployed from this environment; confirm all API routes after Render rebuilds the revision. The root Dockerfile builds the Vite app and serves it from FastAPI on Render's runtime `PORT` (default 8000, one worker). Docker CLI is unavailable here, so a container build could not be verified.

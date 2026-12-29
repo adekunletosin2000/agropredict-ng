@@ -20,8 +20,12 @@ RUN apt-get update \
 COPY pyproject.toml ./
 COPY src/ ./src/
 RUN python -m pip install --no-cache-dir .
-COPY data/ ./data/
-COPY artifacts/ ./artifacts/
+COPY data/cache/faostat_nigeria_yields.json \
+     data/cache/nigeria_adm1.geojson \
+     data/cache/nigeria_adm1.metadata.json \
+     data/cache/nigeria_weather.json \
+     ./data/cache/
+COPY artifacts/metrics.json artifacts/shap_summary.json ./artifacts/
 COPY --from=frontend-build /web/dist/ ./web/dist/
 EXPOSE 8000
 CMD ["/bin/sh", "-c", "exec python -m uvicorn agropredict.api.main:app --host 0.0.0.0 --port \"${PORT:-8000}\" --workers \"${WEB_CONCURRENCY:-1}\""]

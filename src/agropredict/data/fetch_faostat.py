@@ -218,15 +218,20 @@ def fetch_dataset(
         for fetch in (_fetch_faostat, _fetch_owid):
             try:
                 dataset = fetch(http)
+                if failures:
+                    dataset.lineage.source_details["fallback_errors"] = " | ".join(
+                        failures
+                    )
                 return dataset, dataset.lineage.data_status
             except (httpx.HTTPError, ValueError, KeyError, TypeError) as exc:
-                failures.append(f"{fetch.__name__}: {exc}")
+                failures.append(f"{fetch.__name__}: {type(exc).__name__}: {exc}")
 
         if cache_path.exists():
             cached = YieldDataset.model_validate_json(
                 cache_path.read_text(encoding="utf-8")
             )
             cached.lineage.data_status = "Cached Data"
+            cached.lineage.source_details["fallback_errors"] = " | ".join(failures)
             return cached, cached.lineage.data_status
 
         raise RuntimeError(

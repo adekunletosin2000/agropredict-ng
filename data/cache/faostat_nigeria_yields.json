@@ -1,0 +1,1171 @@
+{
+  "lineage": {
+    "source": "Our World in Data Grapher, FAO-derived crop yields (Nigeria)",
+    "url": "https://ourworldindata.org/grapher/",
+    "license": "CC BY 4.0 for the Our World in Data chart dataset; underlying FAO source terms may additionally apply",
+    "coverage_start": 1961,
+    "coverage_end": 2024,
+    "source_details": {
+      "maize": "https://ourworldindata.org/grapher/maize-yields.csv",
+      "sorghum": "https://ourworldindata.org/grapher/sorghum-yield.csv",
+      "cassava": "https://ourworldindata.org/grapher/cassava-yields.csv",
+      "fallback_errors": "_fetch_faostat: HTTPStatusError: Server error '521 <none>' for url 'https://fenixservices.fao.org/faostat/api/v1/en/data/QCL?area_code=159&item_code=56&element_code=5419&output_type=objects'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/521"
+    },
+    "last_fetched_at": "2026-12-29T13:16:00.369641Z",
+    "data_status": "Alternative Public Data"
+  },
+  "records": [
+    {
+      "region_id": "NGA",
+      "year": 1961,
+      "crop": "maize",
+      "yield_mt_ha": 0.8051
+    },
+    {
+      "region_id": "NGA",
+      "year": 1962,
+      "crop": "maize",
+      "yield_mt_ha": 0.8848
+    },
+    {
+      "region_id": "NGA",
+      "year": 1963,
+      "crop": "maize",
+      "yield_mt_ha": 1.0237001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1964,
+      "crop": "maize",
+      "yield_mt_ha": 0.76000005
+    },
+    {
+      "region_id": "NGA",
+      "year": 1965,
+      "crop": "maize",
+      "yield_mt_ha": 0.82620007
+    },
+    {
+      "region_id": "NGA",
+      "year": 1966,
+      "crop": "maize",
+      "yield_mt_ha": 0.85150003
+    },
+    {
+      "region_id": "NGA",
+      "year": 1967,
+      "crop": "maize",
+      "yield_mt_ha": 0.8169001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1968,
+      "crop": "maize",
+      "yield_mt_ha": 1.0283
+    },
+    {
+      "region_id": "NGA",
+      "year": 1969,
+      "crop": "maize",
+      "yield_mt_ha": 0.9154001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1970,
+      "crop": "maize",
+      "yield_mt_ha": 0.9959001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1971,
+      "crop": "maize",
+      "yield_mt_ha": 1.046
+    },
+    {
+      "region_id": "NGA",
+      "year": 1972,
+      "crop": "maize",
+      "yield_mt_ha": 0.57310003
+    },
+    {
+      "region_id": "NGA",
+      "year": 1973,
+      "crop": "maize",
+      "yield_mt_ha": 0.6485
+    },
+    {
+      "region_id": "NGA",
+      "year": 1974,
+      "crop": "maize",
+      "yield_mt_ha": 0.91190004
+    },
+    {
+      "region_id": "NGA",
+      "year": 1975,
+      "crop": "maize",
+      "yield_mt_ha": 1.3718001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1976,
+      "crop": "maize",
+      "yield_mt_ha": 1.1973001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1977,
+      "crop": "maize",
+      "yield_mt_ha": 1.0656
+    },
+    {
+      "region_id": "NGA",
+      "year": 1978,
+      "crop": "maize",
+      "yield_mt_ha": 1.2678001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1979,
+      "crop": "maize",
+      "yield_mt_ha": 1.1482
+    },
+    {
+      "region_id": "NGA",
+      "year": 1980,
+      "crop": "maize",
+      "yield_mt_ha": 1.3161
+    },
+    {
+      "region_id": "NGA",
+      "year": 1981,
+      "crop": "maize",
+      "yield_mt_ha": 1.6438001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1982,
+      "crop": "maize",
+      "yield_mt_ha": 1.3777
+    },
+    {
+      "region_id": "NGA",
+      "year": 1983,
+      "crop": "maize",
+      "yield_mt_ha": 0.9707001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1984,
+      "crop": "maize",
+      "yield_mt_ha": 1.139
+    },
+    {
+      "region_id": "NGA",
+      "year": 1985,
+      "crop": "maize",
+      "yield_mt_ha": 1.1735001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1986,
+      "crop": "maize",
+      "yield_mt_ha": 1.2679001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1987,
+      "crop": "maize",
+      "yield_mt_ha": 1.3533001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1988,
+      "crop": "maize",
+      "yield_mt_ha": 1.6401
+    },
+    {
+      "region_id": "NGA",
+      "year": 1989,
+      "crop": "maize",
+      "yield_mt_ha": 1.3950001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1990,
+      "crop": "maize",
+      "yield_mt_ha": 1.1301
+    },
+    {
+      "region_id": "NGA",
+      "year": 1991,
+      "crop": "maize",
+      "yield_mt_ha": 1.1299001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1992,
+      "crop": "maize",
+      "yield_mt_ha": 1.1181
+    },
+    {
+      "region_id": "NGA",
+      "year": 1993,
+      "crop": "maize",
+      "yield_mt_ha": 1.1848001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1994,
+      "crop": "maize",
+      "yield_mt_ha": 1.2720001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1995,
+      "crop": "maize",
+      "yield_mt_ha": 1.2666
+    },
+    {
+      "region_id": "NGA",
+      "year": 1996,
+      "crop": "maize",
+      "yield_mt_ha": 1.3261
+    },
+    {
+      "region_id": "NGA",
+      "year": 1997,
+      "crop": "maize",
+      "yield_mt_ha": 1.251
+    },
+    {
+      "region_id": "NGA",
+      "year": 1998,
+      "crop": "maize",
+      "yield_mt_ha": 1.32
+    },
+    {
+      "region_id": "NGA",
+      "year": 1999,
+      "crop": "maize",
+      "yield_mt_ha": 1.5998001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2000,
+      "crop": "maize",
+      "yield_mt_ha": 1.3001001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2001,
+      "crop": "maize",
+      "yield_mt_ha": 1.3999001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2002,
+      "crop": "maize",
+      "yield_mt_ha": 1.4899001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2003,
+      "crop": "maize",
+      "yield_mt_ha": 1.4999001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2004,
+      "crop": "maize",
+      "yield_mt_ha": 1.6002
+    },
+    {
+      "region_id": "NGA",
+      "year": 2005,
+      "crop": "maize",
+      "yield_mt_ha": 1.6598002
+    },
+    {
+      "region_id": "NGA",
+      "year": 2006,
+      "crop": "maize",
+      "yield_mt_ha": 1.8182
+    },
+    {
+      "region_id": "NGA",
+      "year": 2007,
+      "crop": "maize",
+      "yield_mt_ha": 1.7049001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2008,
+      "crop": "maize",
+      "yield_mt_ha": 1.9571
+    },
+    {
+      "region_id": "NGA",
+      "year": 2009,
+      "crop": "maize",
+      "yield_mt_ha": 2.1961002
+    },
+    {
+      "region_id": "NGA",
+      "year": 2010,
+      "crop": "maize",
+      "yield_mt_ha": 1.8502
+    },
+    {
+      "region_id": "NGA",
+      "year": 2011,
+      "crop": "maize",
+      "yield_mt_ha": 1.6271001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2012,
+      "crop": "maize",
+      "yield_mt_ha": 1.5118002
+    },
+    {
+      "region_id": "NGA",
+      "year": 2013,
+      "crop": "maize",
+      "yield_mt_ha": 1.4616001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2014,
+      "crop": "maize",
+      "yield_mt_ha": 1.7002001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2015,
+      "crop": "maize",
+      "yield_mt_ha": 1.7188002
+    },
+    {
+      "region_id": "NGA",
+      "year": 2016,
+      "crop": "maize",
+      "yield_mt_ha": 1.7837
+    },
+    {
+      "region_id": "NGA",
+      "year": 2017,
+      "crop": "maize",
+      "yield_mt_ha": 1.6641
+    },
+    {
+      "region_id": "NGA",
+      "year": 2018,
+      "crop": "maize",
+      "yield_mt_ha": 1.6716001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2019,
+      "crop": "maize",
+      "yield_mt_ha": 1.8572
+    },
+    {
+      "region_id": "NGA",
+      "year": 2020,
+      "crop": "maize",
+      "yield_mt_ha": 2.0506003
+    },
+    {
+      "region_id": "NGA",
+      "year": 2021,
+      "crop": "maize",
+      "yield_mt_ha": 2.0538
+    },
+    {
+      "region_id": "NGA",
+      "year": 2022,
+      "crop": "maize",
+      "yield_mt_ha": 2.2326002
+    },
+    {
+      "region_id": "NGA",
+      "year": 2023,
+      "crop": "maize",
+      "yield_mt_ha": 1.9391
+    },
+    {
+      "region_id": "NGA",
+      "year": 2024,
+      "crop": "maize",
+      "yield_mt_ha": 2.0298002
+    },
+    {
+      "region_id": "NGA",
+      "year": 1961,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.84970003
+    },
+    {
+      "region_id": "NGA",
+      "year": 1962,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.9426
+    },
+    {
+      "region_id": "NGA",
+      "year": 1963,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.77570003
+    },
+    {
+      "region_id": "NGA",
+      "year": 1964,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.76460004
+    },
+    {
+      "region_id": "NGA",
+      "year": 1965,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.71330005
+    },
+    {
+      "region_id": "NGA",
+      "year": 1966,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.6806
+    },
+    {
+      "region_id": "NGA",
+      "year": 1967,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.71570003
+    },
+    {
+      "region_id": "NGA",
+      "year": 1968,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.6298
+    },
+    {
+      "region_id": "NGA",
+      "year": 1969,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.5241
+    },
+    {
+      "region_id": "NGA",
+      "year": 1970,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.7091
+    },
+    {
+      "region_id": "NGA",
+      "year": 1971,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.70430005
+    },
+    {
+      "region_id": "NGA",
+      "year": 1972,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.60620004
+    },
+    {
+      "region_id": "NGA",
+      "year": 1973,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.60120004
+    },
+    {
+      "region_id": "NGA",
+      "year": 1974,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0174
+    },
+    {
+      "region_id": "NGA",
+      "year": 1975,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0702
+    },
+    {
+      "region_id": "NGA",
+      "year": 1976,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.60890007
+    },
+    {
+      "region_id": "NGA",
+      "year": 1977,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.94430006
+    },
+    {
+      "region_id": "NGA",
+      "year": 1978,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.70170003
+    },
+    {
+      "region_id": "NGA",
+      "year": 1979,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0413
+    },
+    {
+      "region_id": "NGA",
+      "year": 1980,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1229001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1981,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.6200001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1982,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.6332
+    },
+    {
+      "region_id": "NGA",
+      "year": 1983,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.6202
+    },
+    {
+      "region_id": "NGA",
+      "year": 1984,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0449001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1985,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0101
+    },
+    {
+      "region_id": "NGA",
+      "year": 1986,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.054
+    },
+    {
+      "region_id": "NGA",
+      "year": 1987,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0631
+    },
+    {
+      "region_id": "NGA",
+      "year": 1988,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.085
+    },
+    {
+      "region_id": "NGA",
+      "year": 1989,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.97520006
+    },
+    {
+      "region_id": "NGA",
+      "year": 1990,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0
+    },
+    {
+      "region_id": "NGA",
+      "year": 1991,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.9691
+    },
+    {
+      "region_id": "NGA",
+      "year": 1992,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0795001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1993,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0796
+    },
+    {
+      "region_id": "NGA",
+      "year": 1994,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.08
+    },
+    {
+      "region_id": "NGA",
+      "year": 1995,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.148
+    },
+    {
+      "region_id": "NGA",
+      "year": 1996,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1442
+    },
+    {
+      "region_id": "NGA",
+      "year": 1997,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1075001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1998,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1328001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1999,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1261001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2000,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.12
+    },
+    {
+      "region_id": "NGA",
+      "year": 2001,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1
+    },
+    {
+      "region_id": "NGA",
+      "year": 2002,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1
+    },
+    {
+      "region_id": "NGA",
+      "year": 2003,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1559001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2004,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.22
+    },
+    {
+      "region_id": "NGA",
+      "year": 2005,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.2600001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2006,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.35
+    },
+    {
+      "region_id": "NGA",
+      "year": 2007,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1595
+    },
+    {
+      "region_id": "NGA",
+      "year": 2008,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.2233001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2009,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1145
+    },
+    {
+      "region_id": "NGA",
+      "year": 2010,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.4397
+    },
+    {
+      "region_id": "NGA",
+      "year": 2011,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.2206
+    },
+    {
+      "region_id": "NGA",
+      "year": 2012,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1445
+    },
+    {
+      "region_id": "NGA",
+      "year": 2013,
+      "crop": "sorghum",
+      "yield_mt_ha": 0.97270006
+    },
+    {
+      "region_id": "NGA",
+      "year": 2014,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.2071
+    },
+    {
+      "region_id": "NGA",
+      "year": 2015,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1875
+    },
+    {
+      "region_id": "NGA",
+      "year": 2016,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.3809001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2017,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1923001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2018,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.2081001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2019,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.2349001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2020,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1364001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2021,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1340001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2022,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1941
+    },
+    {
+      "region_id": "NGA",
+      "year": 2023,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.1232
+    },
+    {
+      "region_id": "NGA",
+      "year": 2024,
+      "crop": "sorghum",
+      "yield_mt_ha": 1.0656
+    },
+    {
+      "region_id": "NGA",
+      "year": 1961,
+      "crop": "cassava",
+      "yield_mt_ha": 9.466701
+    },
+    {
+      "region_id": "NGA",
+      "year": 1962,
+      "crop": "cassava",
+      "yield_mt_ha": 8.7665
+    },
+    {
+      "region_id": "NGA",
+      "year": 1963,
+      "crop": "cassava",
+      "yield_mt_ha": 9.7166
+    },
+    {
+      "region_id": "NGA",
+      "year": 1964,
+      "crop": "cassava",
+      "yield_mt_ha": 9.174701
+    },
+    {
+      "region_id": "NGA",
+      "year": 1965,
+      "crop": "cassava",
+      "yield_mt_ha": 9.8697
+    },
+    {
+      "region_id": "NGA",
+      "year": 1966,
+      "crop": "cassava",
+      "yield_mt_ha": 9.211
+    },
+    {
+      "region_id": "NGA",
+      "year": 1967,
+      "crop": "cassava",
+      "yield_mt_ha": 8.957201
+    },
+    {
+      "region_id": "NGA",
+      "year": 1968,
+      "crop": "cassava",
+      "yield_mt_ha": 9.7572
+    },
+    {
+      "region_id": "NGA",
+      "year": 1969,
+      "crop": "cassava",
+      "yield_mt_ha": 9.9779005
+    },
+    {
+      "region_id": "NGA",
+      "year": 1970,
+      "crop": "cassava",
+      "yield_mt_ha": 11.909
+    },
+    {
+      "region_id": "NGA",
+      "year": 1971,
+      "crop": "cassava",
+      "yield_mt_ha": 10.1911
+    },
+    {
+      "region_id": "NGA",
+      "year": 1972,
+      "crop": "cassava",
+      "yield_mt_ha": 9.968801
+    },
+    {
+      "region_id": "NGA",
+      "year": 1973,
+      "crop": "cassava",
+      "yield_mt_ha": 9.896901
+    },
+    {
+      "region_id": "NGA",
+      "year": 1974,
+      "crop": "cassava",
+      "yield_mt_ha": 9.5
+    },
+    {
+      "region_id": "NGA",
+      "year": 1975,
+      "crop": "cassava",
+      "yield_mt_ha": 10.0
+    },
+    {
+      "region_id": "NGA",
+      "year": 1976,
+      "crop": "cassava",
+      "yield_mt_ha": 10.185201
+    },
+    {
+      "region_id": "NGA",
+      "year": 1977,
+      "crop": "cassava",
+      "yield_mt_ha": 10.0
+    },
+    {
+      "region_id": "NGA",
+      "year": 1978,
+      "crop": "cassava",
+      "yield_mt_ha": 10.909101
+    },
+    {
+      "region_id": "NGA",
+      "year": 1979,
+      "crop": "cassava",
+      "yield_mt_ha": 10.4348
+    },
+    {
+      "region_id": "NGA",
+      "year": 1980,
+      "crop": "cassava",
+      "yield_mt_ha": 9.583301
+    },
+    {
+      "region_id": "NGA",
+      "year": 1981,
+      "crop": "cassava",
+      "yield_mt_ha": 9.1667
+    },
+    {
+      "region_id": "NGA",
+      "year": 1982,
+      "crop": "cassava",
+      "yield_mt_ha": 9.360001
+    },
+    {
+      "region_id": "NGA",
+      "year": 1983,
+      "crop": "cassava",
+      "yield_mt_ha": 9.045501
+    },
+    {
+      "region_id": "NGA",
+      "year": 1984,
+      "crop": "cassava",
+      "yield_mt_ha": 9.3725
+    },
+    {
+      "region_id": "NGA",
+      "year": 1985,
+      "crop": "cassava",
+      "yield_mt_ha": 11.246501
+    },
+    {
+      "region_id": "NGA",
+      "year": 1986,
+      "crop": "cassava",
+      "yield_mt_ha": 11.313201
+    },
+    {
+      "region_id": "NGA",
+      "year": 1987,
+      "crop": "cassava",
+      "yield_mt_ha": 10.7733
+    },
+    {
+      "region_id": "NGA",
+      "year": 1988,
+      "crop": "cassava",
+      "yield_mt_ha": 11.461801
+    },
+    {
+      "region_id": "NGA",
+      "year": 1989,
+      "crop": "cassava",
+      "yield_mt_ha": 10.6136
+    },
+    {
+      "region_id": "NGA",
+      "year": 1990,
+      "crop": "cassava",
+      "yield_mt_ha": 11.6533
+    },
+    {
+      "region_id": "NGA",
+      "year": 1991,
+      "crop": "cassava",
+      "yield_mt_ha": 10.1936
+    },
+    {
+      "region_id": "NGA",
+      "year": 1992,
+      "crop": "cassava",
+      "yield_mt_ha": 10.593101
+    },
+    {
+      "region_id": "NGA",
+      "year": 1993,
+      "crop": "cassava",
+      "yield_mt_ha": 10.5935
+    },
+    {
+      "region_id": "NGA",
+      "year": 1994,
+      "crop": "cassava",
+      "yield_mt_ha": 10.5928
+    },
+    {
+      "region_id": "NGA",
+      "year": 1995,
+      "crop": "cassava",
+      "yield_mt_ha": 10.6671
+    },
+    {
+      "region_id": "NGA",
+      "year": 1996,
+      "crop": "cassava",
+      "yield_mt_ha": 10.6646
+    },
+    {
+      "region_id": "NGA",
+      "year": 1997,
+      "crop": "cassava",
+      "yield_mt_ha": 11.881801
+    },
+    {
+      "region_id": "NGA",
+      "year": 1998,
+      "crop": "cassava",
+      "yield_mt_ha": 10.7461
+    },
+    {
+      "region_id": "NGA",
+      "year": 1999,
+      "crop": "cassava",
+      "yield_mt_ha": 9.5998
+    },
+    {
+      "region_id": "NGA",
+      "year": 2000,
+      "crop": "cassava",
+      "yield_mt_ha": 9.700001
+    },
+    {
+      "region_id": "NGA",
+      "year": 2001,
+      "crop": "cassava",
+      "yield_mt_ha": 9.601201
+    },
+    {
+      "region_id": "NGA",
+      "year": 2002,
+      "crop": "cassava",
+      "yield_mt_ha": 9.9013
+    },
+    {
+      "region_id": "NGA",
+      "year": 2003,
+      "crop": "cassava",
+      "yield_mt_ha": 10.4023
+    },
+    {
+      "region_id": "NGA",
+      "year": 2004,
+      "crop": "cassava",
+      "yield_mt_ha": 11.001101
+    },
+    {
+      "region_id": "NGA",
+      "year": 2005,
+      "crop": "cassava",
+      "yield_mt_ha": 10.990201
+    },
+    {
+      "region_id": "NGA",
+      "year": 2006,
+      "crop": "cassava",
+      "yield_mt_ha": 12.0003
+    },
+    {
+      "region_id": "NGA",
+      "year": 2007,
+      "crop": "cassava",
+      "yield_mt_ha": 11.2026005
+    },
+    {
+      "region_id": "NGA",
+      "year": 2008,
+      "crop": "cassava",
+      "yield_mt_ha": 11.800401
+    },
+    {
+      "region_id": "NGA",
+      "year": 2009,
+      "crop": "cassava",
+      "yield_mt_ha": 11.767901
+    },
+    {
+      "region_id": "NGA",
+      "year": 2010,
+      "crop": "cassava",
+      "yield_mt_ha": 12.215501
+    },
+    {
+      "region_id": "NGA",
+      "year": 2011,
+      "crop": "cassava",
+      "yield_mt_ha": 11.2108
+    },
+    {
+      "region_id": "NGA",
+      "year": 2012,
+      "crop": "cassava",
+      "yield_mt_ha": 7.9585004
+    },
+    {
+      "region_id": "NGA",
+      "year": 2013,
+      "crop": "cassava",
+      "yield_mt_ha": 7.0323
+    },
+    {
+      "region_id": "NGA",
+      "year": 2014,
+      "crop": "cassava",
+      "yield_mt_ha": 7.6554003
+    },
+    {
+      "region_id": "NGA",
+      "year": 2015,
+      "crop": "cassava",
+      "yield_mt_ha": 7.2659
+    },
+    {
+      "region_id": "NGA",
+      "year": 2016,
+      "crop": "cassava",
+      "yield_mt_ha": 9.076301
+    },
+    {
+      "region_id": "NGA",
+      "year": 2017,
+      "crop": "cassava",
+      "yield_mt_ha": 9.073701
+    },
+    {
+      "region_id": "NGA",
+      "year": 2018,
+      "crop": "cassava",
+      "yield_mt_ha": 9.4038
+    },
+    {
+      "region_id": "NGA",
+      "year": 2019,
+      "crop": "cassava",
+      "yield_mt_ha": 5.8271003
+    },
+    {
+      "region_id": "NGA",
+      "year": 2020,
+      "crop": "cassava",
+      "yield_mt_ha": 5.7795005
+    },
+    {
+      "region_id": "NGA",
+      "year": 2021,
+      "crop": "cassava",
+      "yield_mt_ha": 5.8358
+    },
+    {
+      "region_id": "NGA",
+      "year": 2022,
+      "crop": "cassava",
+      "yield_mt_ha": 6.1092005
+    },
+    {
+      "region_id": "NGA",
+      "year": 2023,
+      "crop": "cassava",
+      "yield_mt_ha": 6.1961
+    },
+    {
+      "region_id": "NGA",
+      "year": 2024,
+      "crop": "cassava",
+      "yield_mt_ha": 5.8405004
+    }
+  ]
+}

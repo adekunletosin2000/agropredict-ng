@@ -1,0 +1,12 @@
+{
+  "source": "geoBoundaries, gbOpen Nigeria ADM1",
+  "url": "https://www.geoboundaries.org/api/current/gbOpen/NGA/ADM1/",
+  "license": "CC BY 4.0 (geoBoundaries open boundaries)",
+  "coverage_start": null,
+  "coverage_end": null,
+  "temporal_coverage": "not applicable; administrative boundaries",
+  "last_fetched_at": "2026-12-29T13:16:04.253492+00:00",
+  "data_status": "Live Data",
+  "admin_level": 1,
+  "regions": 6
+}

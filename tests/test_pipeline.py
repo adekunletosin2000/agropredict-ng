@@ -130,6 +130,8 @@ def test_fetch_uses_owid_when_faostat_api_fails():
     assert status == "Alternative Public Data"
     assert dataset.lineage.source.startswith("Our World in Data")
     assert {row.crop for row in dataset.records} == {"maize", "sorghum", "cassava"}
+    assert "HTTPStatusError" in dataset.lineage.source_details["fallback_errors"]
+    assert "521" in dataset.lineage.source_details["fallback_errors"]
 
 
 def test_weather_aggregation_and_watch_rules_use_observed_fields():
@@ -228,6 +230,7 @@ def test_weather_fetch_uses_nasa_power_if_open_meteo_fails(tmp_path):
     assert weather["lineage"]["data_status"] == "Alternative Public Data"
     assert weather["lineage"]["source"] == "NASA POWER monthly point API"
     assert weather["features"][0]["latest_annual_precipitation_mm"] == 89.0
+    assert "503" in weather["lineage"]["fallback_errors"][0]
 
 
 def test_temporal_splits_never_train_on_test_years():

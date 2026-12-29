@@ -39,7 +39,9 @@ Weather source priority is Open-Meteo Archive, NASA POWER monthly point data, th
 
 This checkout currently uses the live OWID alternative because the FAOSTAT API returned 521 and its bulk archive returned 403. The training artifact is reproducible with the commands above; no manually-created sample labels are included. `make fetch` fetches yield data, `make train` writes both metric/attribution artifacts, and `make test` runs tests.
 
-Current alternative-source run: `GET /metrics` returns HTTP 200; the artifact contains 180 out-of-fold rows (60 per crop, test years 1965–2024). Maize: R² 0.7042, MAE 0.1595, RMSE 0.2073 MT/ha; sorghum: R² 0.1926, MAE 0.1685, RMSE 0.2173 MT/ha; cassava: R² 0.0386, MAE 1.1758, RMSE 1.6452 MT/ha. Scores describe a national year-only trend model and are not state-level forecasts.
+In a local run after generating the artifacts, `GET /metrics` returns HTTP 200; the artifact contains 180 out-of-fold rows (60 per crop, test years 1965–2024). Maize: R² 0.7042, MAE 0.1595, RMSE 0.2073 MT/ha; sorghum: R² 0.1926, MAE 0.1685, RMSE 0.2173 MT/ha; cassava: R² 0.0386, MAE 1.1758, RMSE 1.6452 MT/ha. Scores describe a national year-only trend model and are not state-level forecasts.
+
+The current fetch run returned an HTTP 521 error from the FAOSTAT QCL API, then successfully fetched all three verified OWID Grapher series. The exact upstream failure is retained in the yield lineage's `source_details.fallback_errors`. The geoBoundaries ADM1 fetch and Open-Meteo archive fetch both succeeded live for the six configured states; weather coverage is 2015–2025. No sample observations or geometry were used.
 
 ## Run locally
 
@@ -88,13 +90,13 @@ Invoke-WebRequest -Method Head http://localhost:9000/
 Invoke-RestMethod http://localhost:9000/health
 ```
 
-The image defaults to `PORT=8000` and `WEB_CONCURRENCY=1`; Render's runtime `PORT` overrides the default. Uvicorn runs as PID 1 via `exec`, so bind/startup failures are visible in container logs. The image includes `data/` and `artifacts/` when present. Compose runs the same single service with local port 8000 by default: `docker compose up --build` (set `$env:PORT=9000` first to test a different port).
+The image defaults to `PORT=8000` and `WEB_CONCURRENCY=1`; Render's runtime `PORT` overrides the default. Uvicorn runs as PID 1 via `exec`, so bind/startup failures are visible in container logs. The image explicitly requires and bundles the verified `data/cache/faostat_nigeria_yields.json`, `data/cache/nigeria_adm1.geojson`, its metadata sidecar, `data/cache/nigeria_weather.json`, `artifacts/metrics.json`, and `artifacts/shap_summary.json`. `.dockerignore` excludes local `data/raw/` drops and allowlists only these runtime cache/artifact files. These generated public-source outputs are allowlisted in `.gitignore` so they can be included in the Render build's source revision. Compose runs the same single service with local port 8000 by default: `docker compose up --build` (set `$env:PORT=9000` first to test a different port).
 
 The Docker CLI is unavailable in the current development environment, so an image build and container-level port probe could not be run here. `npm run build`, API tests for `HEAD /`/`GET /`, and Compose YAML validation are used locally instead.
 
 ## Deployment
 
-The single-container image is Render-compatible but a public deployment has **not** been performed: no hosting account, credentials, or public URL were provided. On Render, create a Docker web service from the repository root and allow Render's injected `PORT`; the container binds `0.0.0.0:$PORT` with one worker. Persist `/app/data` and `/app/artifacts` if the service will refresh data or train at runtime. The image includes current artifacts if present at build time. Keep ingestion/training as a controlled release step and retain the generated artifacts with their lineage.
+The public Render URL is [https://agropredict-ng.onrender.com](https://agropredict-ng.onrender.com). On December 29, 2026, the live frontend and `/health` returned HTTP 200, but `/metrics`, `/shap`, `/regions`, and `/weather` returned HTTP 503 because the deployed image did not contain those files. This checkout now contains the refreshed, verified build inputs listed above, but it does not itself update Render; redeploy the revision containing these files before claiming the live data endpoints are fixed. After deployment, verify `HEAD /`, `GET /`, `/health`, `/docs`, `/metrics`, `/shap`, `/regions`, and `/weather`. Render's runtime `PORT` is used with one worker. Persist `/app/data` and `/app/artifacts` only if the service will refresh data or train at runtime; the bundled files provide the initial read-only runtime data.
 
 ## Limitations
 

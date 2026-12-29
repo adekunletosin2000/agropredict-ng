@@ -45,7 +45,7 @@ async function readJson<T>(path: string): Promise<T> {
 }
 
 function Metric({ label, value, unit, badge }: { label: string; value: string; unit?: string; badge?: string }) {
-  return <article className="metric-card"><div className="metric-label">{label}</div><div className="metric-value">{value}<small>{unit}</small></div>{badge && <span className="badge">{badge}</span>}</article>;
+  return <article className="metric-card"><div className="metric-header"><div className="metric-label">{label}</div>{badge && <span className="badge">{badge}</span>}</div><div className="metric-value">{value}<small>{unit}</small></div></article>;
 }
 
 function FitMap({ geo, weather, layer }: { geo: GeoFeatureCollection; weather: WeatherBundle; layer: string }) {
