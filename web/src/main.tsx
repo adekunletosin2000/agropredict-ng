@@ -6,7 +6,9 @@ import type { Layer, PathOptions } from "leaflet";
 import "leaflet/dist/leaflet.css";
 import "./style.css";
 
-const API = import.meta.env.VITE_API_BASE_URL ?? "http://localhost:8000";
+const API =
+  import.meta.env.VITE_API_BASE_URL ||
+  (import.meta.env.PROD ? "" : "http://localhost:8000");
 type MetricBundle = {
   data_status: string;
   lineage: { source: string; license: string; coverage_start: number; coverage_end: number };
